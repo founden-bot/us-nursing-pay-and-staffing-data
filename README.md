@@ -1,0 +1,79 @@
+# US Nursing Pay, Licensure Compact & Hospital Hiring Open Dataset
+
+Structured, machine-readable US nursing wage benchmarks, Nurse Licensure Compact (eNLC) state statuses, and live US hospital/health-system nursing hiring counts maintained by [NursingJobs.Now](https://nursingjobs.now/).
+
+Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, workforce analysts, and AI assistants with attribution to [NursingJobs.Now](https://nursingjobs.now/)).
+
+## Snapshot Highlights (December 17, 2026)
+
+- **Live US nursing openings tracked**: **81,651** active roles across **1,136** verified US health systems, hospitals, public nursing boards, and travel nursing agencies ([Browse live US nursing jobs](https://nursingjobs.now/))
+- **National CMS hospital RN hourly average**: **$60.43/hr** across **2,877** reporting US acute-care hospitals (LPN average: **$35.03/hr**; nursing aide average: **$23.53/hr**; source: CMS Medicare FY 2027 Occupational Mix Survey PUF)
+- **Nurse Licensure Compact (eNLC) coverage**: **40** enacted compact jurisdictions ([Interactive RN Compact License Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder))
+
+## Files in This Repository
+
+| File | Description | Live Interactive Hub |
+|---|---|---|
+| [data/state-hospital-rn-wages.csv](data/state-hospital-rn-wages.csv) | State-by-state CMS hospital RN, LPN, nursing aide, and MA hourly wages & paid hours | [Hospital Nurse Pay by Facility](https://nursingjobs.now/hospital-nurse-pay) |
+| [data/nurse-compact-states.csv](data/nurse-compact-states.csv) | 50-state & territory Nurse Licensure Compact (eNLC) enactment status and nursing boards | [Transfer Nursing License by State](https://nursingjobs.now/transfer-nursing-license) |
+| [data/top-us-nursing-employers-live.csv](data/top-us-nursing-employers-live.csv) | Top 100 US hospitals, health systems, federal boards & travel agencies ranked by live open US nursing roles | [US Nursing Employers Directory](https://nursingjobs.now/employers) |
+
+## Top 15 US States by CMS Hospital RN Hourly Wage
+
+| State | RN Avg Hourly | LPN Avg Hourly | Nursing Aide Avg | Reporting Hospitals |
+|---|---:|---:|---:|---:|
+| CA | $85.20/hr | $42.49/hr | $27.98/hr | 259 |
+| WA | $73.16/hr | $40.68/hr | $28.90/hr | 44 |
+| OR | $70.29/hr | $41.52/hr | $27.59/hr | 31 |
+| NM | $67.55/hr | $37.00/hr | $21.42/hr | 19 |
+| HI | $67.32/hr | $36.04/hr | $25.05/hr | 11 |
+| VT | $66.30/hr | $36.83/hr | $31.45/hr | 6 |
+| DC | $65.88/hr | $46.08/hr | $26.18/hr | 6 |
+| MA | $64.72/hr | $45.32/hr | $24.60/hr | 51 |
+| CT | $64.33/hr | $47.56/hr | $24.90/hr | 25 |
+| AK | $63.69/hr | $43.66/hr | $26.05/hr | 6 |
+| NY | $63.42/hr | $35.51/hr | $25.66/hr | 124 |
+| NJ | $62.46/hr | $36.72/hr | $24.44/hr | 61 |
+| NH | $62.36/hr | $39.59/hr | $27.63/hr | 13 |
+| ME | $62.04/hr | $38.08/hr | $28.81/hr | 13 |
+| AZ | $61.06/hr | $36.42/hr | $22.12/hr | 54 |
+
+Explore hospital-by-hospital hourly pay and live posted RN, LPN, NP, CRNA, and CNA ranges at [NursingJobs.Now Salaries](https://nursingjobs.now/salaries) and [Live Posted Nursing Pay](https://nursingjobs.now/pay).
+
+## Top 15 US Organizations Hiring Nurses Live (Dec 17, 2026)
+
+| Rank | Organization | Category | HQ | Open US Nursing Jobs |
+|---:|---|---|---|---:|
+| 1 | [Cross Country Healthcare](https://nursingjobs.now/employers/cross-country-healthcare) | Travel, locum tenens and per diem staffing | Boca Raton, FL | 5,851 |
+| 2 | [Trustaff](https://nursingjobs.now/employers/trustaff) | Travel nursing agency | Cincinnati, OH | 5,137 |
+| 3 | [TotalMed](https://nursingjobs.now/employers/totalmed) | Travel nursing agency | Appleton, WI | 3,112 |
+| 4 | [Advocate Health](https://nursingjobs.now/employers/advocate-health) | Health system | Charlotte, NC | 2,283 |
+| 5 | [AdventHealth](https://nursingjobs.now/employers/adventhealth) | Health system | Altamonte Springs, FL | 2,115 |
+| 6 | [Universal Health Services](https://nursingjobs.now/employers/universal-health-services) | Behavioral health and hospitals | King of Prussia, PA | 1,981 |
+| 7 | [BAYADA Home Health Care](https://nursingjobs.now/employers/bayada) | Home health care | Moorestown, NJ | 1,387 |
+| 8 | [Cleveland Clinic](https://nursingjobs.now/employers/cleveland-clinic) | Academic medical center | Cleveland, OH | 1,192 |
+| 9 | [Fastaff Travel Nursing](https://nursingjobs.now/employers/fastaff) | Rapid-response travel nursing | Greenwood Village, CO | 1,155 |
+| 10 | [UPMC](https://nursingjobs.now/employers/upmc) | Integrated health system | Pittsburgh, PA | 1,059 |
+| 11 | [Sentara Health](https://nursingjobs.now/employers/sentara-health) | Health system | Norfolk, VA | 1,015 |
+| 12 | [Beth Israel Lahey Health](https://nursingjobs.now/employers/beth-israel-lahey-health) | Health system | Cambridge, MA | 856 |
+| 13 | [USAJOBS](https://nursingjobs.now/employers/usajobs) | Federal government job board | Washington, DC | 822 |
+| 14 | [Novant Health](https://nursingjobs.now/employers/novant-health) | Nonprofit health system | Winston-Salem, NC | 797 |
+| 15 | [Signature HealthCARE](https://nursingjobs.now/employers/signature-healthcare-snf) | Skilled nursing & rehab network | Louisville, KY | 695 |
+
+## Free Interactive US Nursing Tools
+
+- [RN Compact License Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder)
+- [Travel Nurse Stipend & Weekly Pay Calculator](https://nursingjobs.now/calculators/travel-nurse-stipend-calculator)
+- [US Nursing Pay Calculator](https://nursingjobs.now/healthcare-pay-calculator)
+- [New Grad RN Jobs & Hospital Nurse Residencies](https://nursingjobs.now/new-grad-nurse-jobs)
+- [US Hospital Star Ratings & Nurse Communication](https://nursingjobs.now/hospital-star-ratings)
+
+## Sources & Methodology
+
+- **Hospital Nurse Wages**: Centers for Medicare & Medicaid Services (CMS), Medicare Wage Index Occupational Mix Survey (FY 2027 April PUF), processed 2026-12-02. Full methodology at [NursingJobs.Now Methodology](https://nursingjobs.now/methodology).
+- **Nurse Licensure Compact**: National Council of State Boards of Nursing (NCSBN) NLC enactment records, verified 2026-11-09.
+- **Live Hiring Counts**: Nightly ingestion from direct hospital ATS portals (Workday, Phenom, iCIMS, HealthcareSource, Jibe, SmartRecruiters, Taleo, Dayforce, Greenhouse), federal USAJOBS nursing series (0605/0610/0620/0621), state/county NEOGOV public health boards, and travel nursing agencies.
+
+## Citation
+
+> NursingJobs.Now (2026). *US Nursing Pay, Licensure Compact & Hospital Hiring Open Dataset*. https://nursingjobs.now/hospital-nurse-pay
