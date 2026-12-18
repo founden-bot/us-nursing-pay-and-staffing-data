@@ -1,0 +1,32 @@
+specialty,slug,assignments,posted_pay_assignments,employers,p25_weekly_usd,median_weekly_usd,p75_weekly_usd,measured_at
+"Certified registered nurse anesthetist",crna,26,7,2,6680,7060,7460,2026-12-18T06:30:14.165Z
+"Nurse practitioner",nurse-practitioner,22,12,3,3442.25,3550,3951.25,2026-12-18T06:30:14.165Z
+"Nurse educator",nurse-educator,3,3,1,3210.5,3360,3582.5,2026-12-18T06:30:14.165Z
+"Nurse manager",nurse-manager,18,17,6,2419,2716,2853,2026-12-18T06:30:14.165Z
+"Cath lab nurse",cath-lab-nurse,292,278,16,2464.25,2671.5,2915.25,2026-12-18T06:30:14.165Z
+"Charge nurse",charge-nurse,7,7,2,2024.5,2580,2601,2026-12-18T06:30:14.165Z
+"Infusion nurse",infusion-nurse,26,25,7,2355,2570,2769,2026-12-18T06:30:14.165Z
+"Nurse supervisor",nurse-supervisor,20,19,7,2404,2521,2740,2026-12-18T06:30:14.165Z
+"Labor and delivery nurse",labor-and-delivery-nurse,546,515,17,2189.5,2492,2855,2026-12-18T06:30:14.165Z
+"Operating room nurse",or-nurse,873,845,18,2232,2478,2753,2026-12-18T06:30:14.165Z
+"RN case manager",rn-case-manager,160,158,15,2241.75,2475,2832,2026-12-18T06:30:14.165Z
+"Wound care nurse",wound-care-nurse,14,12,7,2335.75,2460,2676.25,2026-12-18T06:30:14.165Z
+"Endoscopy nurse",endoscopy-nurse,67,64,13,2151,2385.5,2575.75,2026-12-18T06:30:14.165Z
+"NICU nurse",nicu-nurse,127,122,14,2118.5,2381,2594.5,2026-12-18T06:30:14.165Z
+"Home health nurse",home-health-nurse,109,102,14,2030,2347,2552.5,2026-12-18T06:30:14.165Z
+"PACU nurse",pacu-nurse,165,150,16,2056.25,2316.5,2538.75,2026-12-18T06:30:14.165Z
+"ICU nurse",icu-nurse,1455,1348,18,2074.75,2293,2565,2026-12-18T06:30:14.165Z
+"Pediatric nurse",pediatric-nurse,69,56,14,2049.75,2222.5,2421.25,2026-12-18T06:30:14.165Z
+"Clinic nurse",ambulatory-care-nurse,45,42,11,2050,2197.5,2394.75,2026-12-18T06:30:14.165Z
+"Emergency room nurse",er-nurse,1504,1408,18,2018.25,2195,2405,2026-12-18T06:30:14.165Z
+"Registered nurse",registered-nurse,908,809,19,1979,2188,2410,2026-12-18T06:30:14.165Z
+"Telemetry nurse",telemetry-nurse,1378,1260,18,1968.75,2173.5,2351.25,2026-12-18T06:30:14.165Z
+"Oncology nurse",oncology-nurse,94,85,16,1951,2163,2475,2026-12-18T06:30:14.165Z
+"Med-surg nurse",med-surg-nurse,1200,1118,17,1923.25,2133.5,2354.75,2026-12-18T06:30:14.165Z
+"Dialysis nurse",dialysis-nurse,31,30,12,1990.5,2107,2351.5,2026-12-18T06:30:14.165Z
+"Psychiatric nurse",psychiatric-nurse,95,93,14,1930,2073,2259,2026-12-18T06:30:14.165Z
+"Hospice nurse",hospice-nurse,21,18,7,2025,2056,2429.5,2026-12-18T06:30:14.165Z
+"Mother-baby nurse",mother-baby-nurse,53,52,12,1622.25,1979.5,2320.5,2026-12-18T06:30:14.165Z
+"Licensed practical nurse",licensed-practical-nurse,197,177,16,1332,1498,1673,2026-12-18T06:30:14.165Z
+"Certified nursing assistant",certified-nursing-assistant,42,35,8,871.5,1044,1187,2026-12-18T06:30:14.165Z
+"Patient care technician",patient-care-technician,4,4,2,869.25,889.5,901.75,2026-12-18T06:30:14.165Z
