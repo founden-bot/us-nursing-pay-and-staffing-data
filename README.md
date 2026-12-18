@@ -8,6 +8,7 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
 
 - **Live US nursing openings tracked**: **136,283** active roles across **2,165** verified-logo US health systems, hospitals, public nursing boards, and travel nursing agencies ([Browse live US nursing jobs](https://nursingjobs.now/))
 - **National CMS hospital RN hourly average**: **$60.43/hr** across **2,877** reporting US acute-care hospitals (LPN average: **$35.03/hr**; nursing aide average: **$23.53/hr**; source: CMS Medicare FY 2027 Occupational Mix Survey PUF)
+- **Live travel nurse weekly pay benchmark**: **9,613** active travel assignments (**8,889** with posted gross weekly pay) across **21** US staffing agencies, **51** states/DC, and **31** specialties - median **$2,244/wk** (IQR **$2,016–$2,525/wk**) ([Live keyless JSON API](https://nursingjobs.now/travel-nurse-pay.json))
 - **Nurse Licensure Compact (eNLC) coverage**: **40** enacted compact jurisdictions ([Interactive RN Compact License Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder))
 
 ## Files in This Repository
