@@ -17,6 +17,8 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
 |---|---|---|
 | [data/state-hospital-rn-wages.csv](data/state-hospital-rn-wages.csv) | State-by-state CMS hospital RN, LPN, nursing aide, and MA hourly wages & paid hours | [Hospital Nurse Pay by Facility](https://nursingjobs.now/hospital-nurse-pay) |
 | [data/nurse-compact-states.csv](data/nurse-compact-states.csv) | 50-state & territory Nurse Licensure Compact (eNLC) enactment status and nursing boards | [Transfer Nursing License by State](https://nursingjobs.now/transfer-nursing-license) |
+| [data/travel-nurse-weekly-pay-by-state.csv](data/travel-nurse-weekly-pay-by-state.csv) | Live 51-state/DC travel nurse gross weekly pay medians & IQR from 9,613 open assignments | [Travel Nurse Pay Benchmarks](https://nursingjobs.now/travel-nurse-pay) |
+| [data/travel-nurse-weekly-pay-by-specialty.csv](data/travel-nurse-weekly-pay-by-specialty.csv) | Live 31-specialty travel nurse gross weekly pay medians & IQR (ICU, ER, OR, L&D, Telemetry, Med-Surg) | [Travel Nurse Pay JSON API](https://nursingjobs.now/travel-nurse-pay.json) |
 | [data/top-us-nursing-employers-live.csv](data/top-us-nursing-employers-live.csv) | Top 100 US hospitals, health systems, federal boards & travel agencies ranked by live open US nursing roles | [US Nursing Employers Directory](https://nursingjobs.now/employers) |
 
 ## Top 15 US States by CMS Hospital RN Hourly Wage
