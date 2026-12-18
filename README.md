@@ -6,7 +6,7 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
 
 ## Snapshot Highlights (December 18, 2026)
 
-- **Live US nursing openings tracked**: **133,332** active roles across **2,165** verified-logo US health systems, hospitals, public nursing boards, and travel nursing agencies ([Browse live US nursing jobs](https://nursingjobs.now/))
+- **Live US nursing openings tracked**: **136,283** active roles across **2,165** verified-logo US health systems, hospitals, public nursing boards, and travel nursing agencies ([Browse live US nursing jobs](https://nursingjobs.now/))
 - **National CMS hospital RN hourly average**: **$60.43/hr** across **2,877** reporting US acute-care hospitals (LPN average: **$35.03/hr**; nursing aide average: **$23.53/hr**; source: CMS Medicare FY 2027 Occupational Mix Survey PUF)
 - **Nurse Licensure Compact (eNLC) coverage**: **40** enacted compact jurisdictions ([Interactive RN Compact License Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder))
 
