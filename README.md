@@ -4,9 +4,9 @@ Structured, machine-readable US nursing wage benchmarks, Nurse Licensure Compact
 
 Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, workforce analysts, and AI assistants with attribution to [NursingJobs.Now](https://nursingjobs.now/)).
 
-## Snapshot Highlights (December 17, 2026)
+## Snapshot Highlights (December 18, 2026)
 
-- **Live US nursing openings tracked**: **103,143** active roles across **2,088** verified-logo US health systems, hospitals, public nursing boards, and travel nursing agencies ([Browse live US nursing jobs](https://nursingjobs.now/))
+- **Live US nursing openings tracked**: **106,812** active roles across **2,090** verified-logo US health systems, hospitals, public nursing boards, and travel nursing agencies ([Browse live US nursing jobs](https://nursingjobs.now/))
 - **National CMS hospital RN hourly average**: **$60.43/hr** across **2,877** reporting US acute-care hospitals (LPN average: **$35.03/hr**; nursing aide average: **$23.53/hr**; source: CMS Medicare FY 2027 Occupational Mix Survey PUF)
 - **Nurse Licensure Compact (eNLC) coverage**: **40** enacted compact jurisdictions ([Interactive RN Compact License Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder))
 
