@@ -77,3 +77,27 @@ Explore hospital-by-hospital hourly pay and live posted RN, LPN, NP, CRNA, and C
 ## Citation
 
 > NursingJobs.Now (2026). *US Nursing Pay, Licensure Compact & Hospital Hiring Open Dataset*. https://nursingjobs.now/hospital-nurse-pay
+
+## Live Remote MCP Server & AI Agent Access
+
+Query live US nursing jobs, posted hourly/weekly wages, compact license rules, and hospital hiring counts directly from Claude, Cursor, ChatGPT, or custom agents using our free, no-key Streamable HTTP MCP server:
+
+- **MCP Endpoint:** `https://nursingjobs.now/api/mcp` (Official MCP Registry: `now.nursingjobs/nursing-jobs`)
+- **A2A Agent Card:** `https://nursingjobs.now/.well-known/agent-card.json`
+- **AI Summary (`llms.txt`):** `https://nursingjobs.now/llms.txt`
+
+```bash
+# Claude Code
+claude mcp add --transport http nursingjobs-now https://nursingjobs.now/api/mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "nursingjobs-now": {
+      "type": "http",
+      "url": "https://nursingjobs.now/api/mcp"
+    }
+  }
+}
+```
