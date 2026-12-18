@@ -1,5 +1,7 @@
 # US Nursing Pay, Licensure Compact & Hospital Hiring Open Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25371233.svg)](https://doi.org/10.5281/zenodo.25371233)
+
 Structured, machine-readable US nursing wage benchmarks, Nurse Licensure Compact (eNLC) state statuses, and live US hospital/health-system nursing hiring counts maintained by [NursingJobs.Now](https://nursingjobs.now/).
 
 Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, workforce analysts, and AI assistants with attribution to [NursingJobs.Now](https://nursingjobs.now/)).
@@ -104,3 +106,7 @@ claude mcp add --transport http nursingjobs-now https://nursingjobs.now/api/mcp
   }
 }
 ```
+
+## Permanent Archive (Zenodo DOI)
+
+Archived snapshot (CC BY 4.0): [https://doi.org/10.5281/zenodo.25371233](https://doi.org/10.5281/zenodo.25371233) ([Zenodo record 25371233](https://zenodo.org/records/25371233)).
