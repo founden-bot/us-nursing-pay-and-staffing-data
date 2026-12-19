@@ -21,6 +21,7 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
 | [data/nurse-compact-states.csv](data/nurse-compact-states.csv) | 50-state & territory Nurse Licensure Compact (eNLC) enactment status and nursing boards | [Transfer Nursing License by State](https://nursingjobs.now/transfer-nursing-license) |
 | [data/travel-nurse-weekly-pay-by-state.csv](data/travel-nurse-weekly-pay-by-state.csv) | Live 51-state/DC travel nurse gross weekly pay medians & IQR from 9,613 open assignments | [Travel Nurse Pay Benchmarks](https://nursingjobs.now/travel-nurse-pay) |
 | [data/travel-nurse-weekly-pay-by-specialty.csv](data/travel-nurse-weekly-pay-by-specialty.csv) | Live 31-specialty travel nurse gross weekly pay medians & IQR (ICU, ER, OR, L&D, Telemetry, Med-Surg) | [Travel Nurse Pay JSON API](https://nursingjobs.now/travel-nurse-pay.json) |
+| [data/travel-nurse-weekly-pay-by-agency.csv](data/travel-nurse-weekly-pay-by-agency.csv) | Live US travel nurse gross weekly pay medians & open contract counts across participating staffing agencies | [Highest-Paying Travel Nurse Agencies (Jan 2027)](https://nursingjobs.now/2027/travel-nurse-agencies-highest-paying-2027) |
 | [data/top-us-nursing-employers-live.csv](data/top-us-nursing-employers-live.csv) | Top 100 US hospitals, health systems, federal boards & travel agencies ranked by live open US nursing roles | [US Nursing Employers Directory](https://nursingjobs.now/employers) |
 
 ## Top 15 US States by CMS Hospital RN Hourly Wage
@@ -110,3 +111,14 @@ claude mcp add --transport http nursingjobs-now https://nursingjobs.now/api/mcp
 ## Permanent Archive (Zenodo DOI)
 
 Archived snapshot (CC BY 4.0): [https://doi.org/10.5281/zenodo.25371233](https://doi.org/10.5281/zenodo.25371233) ([Zenodo record 25371233](https://zenodo.org/records/25371233)).
+
+## January 2027 US Nursing Hiring Surge Benchmarks
+
+Live, nightly-refreshed US nursing compensation and hiring hubs built on these open datasets:
+
+- [January 2027 US Hospital RN & LPN Hiring Surge: Weekly Pay & Bonuses](https://nursingjobs.now/2027/january-2027-rn-lpn-hospital-hiring-surge)
+- [January 2027 Travel Nurse Contract Starts: Top 20 US Metro Pay & FY2027 GSA Stipends](https://nursingjobs.now/2027/january-2027-travel-nurse-contract-starts)
+- [Highest-Paying Travel Nurse Agencies in January 2027 (Live Weekly Pay)](https://nursingjobs.now/2027/travel-nurse-agencies-highest-paying-2027)
+- [2027 LPN & LVN Weekly Travel Pay, Staff Wages & Sign-On Bonuses by State](https://nursingjobs.now/2027/lpn-travel-and-staff-pay-2027)
+- [January & Spring 2027 New-Grad RN Residency Programs](https://nursingjobs.now/2027/new-grad-rn-residency-programs-january-2027)
+- [Single-File AI & Researcher Markdown Reference (`/llms-full.txt`)](https://nursingjobs.now/llms-full.txt) | [Free Public MCP Server (`/api/mcp`)](https://nursingjobs.now/data)
