@@ -122,3 +122,15 @@ Live, nightly-refreshed US nursing compensation and hiring hubs built on these o
 - [2027 LPN & LVN Weekly Travel Pay, Staff Wages & Sign-On Bonuses by State](https://nursingjobs.now/2027/lpn-travel-and-staff-pay-2027)
 - [January & Spring 2027 New-Grad RN Residency Programs](https://nursingjobs.now/2027/new-grad-rn-residency-programs-january-2027)
 - [Single-File AI & Researcher Markdown Reference (`/llms-full.txt`)](https://nursingjobs.now/llms-full.txt) | [Free Public MCP Server (`/api/mcp`)](https://nursingjobs.now/data)
+
+## Live Feeds, Syndication & Weekly Briefing
+
+- **Free US Nursing XML Job Feed (Indeed XML format, refreshed nightly):** https://nursingjobs.now/job-feed
+- **RSS Feed — Newest US Nursing Jobs with Posted Pay:** https://nursingjobs.now/rss/jobs.xml
+- **RSS Feed — Daily US Nursing Pay by Specialty & State (CC BY 4.0):** https://nursingjobs.now/rss/pay-posts.xml
+- **Weekly US Nursing Market & Pay Podcast (English & Spanish RSS):** https://nursingjobs.now/podcast (`https://nursingjobs.now/podcast.xml`, `https://nursingjobs.now/es/podcast.xml`)
+- **January 2027 US Nursing Pay Hubs:**
+  - [21-Agency Travel Nurse Weekly Pay Tracker](https://nursingjobs.now/travel-nurse-pay)
+  - [Highest-Paying Travel Nurse Agencies (Jan 2027)](https://nursingjobs.now/2027/travel-nurse-agencies-highest-paying-2027)
+  - [2027 LPN & LVN Travel & Staff Pay](https://nursingjobs.now/2027/lpn-travel-and-staff-pay-2027)
+  - [January & Spring 2027 New-Grad RN Residencies](https://nursingjobs.now/2027/new-grad-rn-residency-programs-january-2027)
