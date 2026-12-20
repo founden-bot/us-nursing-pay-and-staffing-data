@@ -23,6 +23,7 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
 | [data/travel-nurse-weekly-pay-by-specialty.csv](data/travel-nurse-weekly-pay-by-specialty.csv) | Live 31-specialty travel nurse gross weekly pay medians & IQR (ICU, ER, OR, L&D, Telemetry, Med-Surg) | [Travel Nurse Pay JSON API](https://nursingjobs.now/travel-nurse-pay.json) |
 | [data/travel-nurse-weekly-pay-by-agency.csv](data/travel-nurse-weekly-pay-by-agency.csv) | Live US travel nurse gross weekly pay medians & open contract counts across participating staffing agencies | [Highest-Paying Travel Nurse Agencies (Jan 2027)](https://nursingjobs.now/2027/travel-nurse-agencies-highest-paying-2027) |
 | [data/top-us-nursing-employers-live.csv](data/top-us-nursing-employers-live.csv) | Top 100 US hospitals, health systems, federal boards & travel agencies ranked by live open US nursing roles | [US Nursing Employers Directory](https://nursingjobs.now/employers) |
+| [data/nurse-residency-applications-2027.csv](data/nurse-residency-applications-2027.csv) | Eight application windows across five US hospital programs, checked December 20, 2026 | [New graduate RN programs](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=open-data&utm_campaign=residency-2027#application-dates) |
 
 ## Top 15 US States by CMS Hospital RN Hourly Wage
 
@@ -111,6 +112,12 @@ claude mcp add --transport http nursingjobs-now https://nursingjobs.now/api/mcp
 ## Permanent Archive (Zenodo DOI)
 
 Archived snapshot (CC BY 4.0): [https://doi.org/10.5281/zenodo.25371233](https://doi.org/10.5281/zenodo.25371233) ([Zenodo record 25371233](https://zenodo.org/records/25371233)).
+
+## When to apply for a 2027 nurse residency
+
+Two Dallas programs that start in July take applications in January. Children’s Health lists January 18 to 27. UT Southwestern lists January 25 to February 5. The [application calendar CSV](data/nurse-residency-applications-2027.csv) separates dates to apply from dates to start, so students can sort by the deadline that matters to them. It also covers St. Jude in Memphis, Renown Health in Reno and Children’s Hospital Colorado.
+
+Each row names the hospital’s source and the day we checked it. This snapshot covers published schedules. Some programs may have no open listings yet. Confirm local cutoffs with the program before submitting. For current jobs, use the [hospital residency directory](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=open-data&utm_campaign=residency-2027#application-dates).
 
 ## January 2027 US Nursing Hiring Surge Benchmarks
 
