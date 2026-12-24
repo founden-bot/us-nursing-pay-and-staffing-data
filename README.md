@@ -141,3 +141,10 @@ Live, nightly-refreshed US nursing compensation and hiring hubs built on these o
   - [Highest-Paying Travel Nurse Agencies (Jan 2027)](https://nursingjobs.now/2027/travel-nurse-agencies-highest-paying-2027)
   - [2027 LPN & LVN Travel & Staff Pay](https://nursingjobs.now/2027/lpn-travel-and-staff-pay-2027)
   - [January & Spring 2027 New-Grad RN Residencies](https://nursingjobs.now/2027/new-grad-rn-residency-programs-january-2027)
+
+## Companion Open Dataset: US Nurse Contract Repayment Laws & Named Contracts (December 2026)
+
+- **Open Dataset (CSV & JSON, CC BY 4.0):** [founden-bot/us-nurse-contract-laws](https://github.com/founden-bot/us-nurse-contract-laws) - 31 state and federal rules read from statutory text (including NY Labor Law 1052 and CA AB 692), 9 court cases, and 40 named hospital, staffing agency, and federal program contracts with calculated monthly repayment schedules.
+- **Interactive Contract Exit Cost Calculator (free, no sign-up, contracts not stored):** https://nursingjobs.now/breaking-a-nursing-contract
+- **Travel Nurse Assignment Exit Costs:** https://nursingjobs.now/breaking-a-nursing-contract/travel-nurse
+- **40 Named Nurse Contracts by Employer:** https://nursingjobs.now/nurse-contracts
