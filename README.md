@@ -72,6 +72,7 @@ Explore hospital-by-hospital hourly pay and live posted RN, LPN, NP, CRNA, and C
 
 ## Free Interactive US Nursing Tools
 
+- [January 2027 Travel Nurse Offer Check (RN & LPN Pay-Package Verifier + Shareable Card)](https://nursingjobs.now/travel-nurse-offer-check) (also available via MCP tool `check_travel_nurse_offer`)
 - [RN Compact License Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder)
 - [Travel Nurse Stipend & Weekly Pay Calculator](https://nursingjobs.now/calculators/travel-nurse-stipend-calculator)
 - [US Nursing Pay Calculator](https://nursingjobs.now/healthcare-pay-calculator)
@@ -126,6 +127,7 @@ The files are a snapshot. The calendar itself is kept up to date and can be read
 
 ## January 2027 US Nursing Hiring Surge Benchmarks
 
+- [January 2027 Travel Nurse Offer Check: Verify Weekly Base + FY2027 GSA Stipends Against Live Local Market](https://nursingjobs.now/travel-nurse-offer-check)
 Live, nightly-refreshed US nursing compensation and hiring hubs built on these open datasets:
 
 - [January 2027 US Hospital RN & LPN Hiring Surge: Weekly Pay & Bonuses](https://nursingjobs.now/2027/january-2027-rn-lpn-hospital-hiring-surge)
