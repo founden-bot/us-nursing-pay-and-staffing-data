@@ -25,6 +25,8 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
 | [data/top-us-nursing-employers-live.csv](data/top-us-nursing-employers-live.csv) | Top 100 US hospitals, health systems, federal boards & travel agencies ranked by live open US nursing roles | [US Nursing Employers Directory](https://nursingjobs.now/employers) |
 | [data/nurse-residency-applications-2027.csv](data/nurse-residency-applications-2027.csv) | Eight application windows across five US hospital programs, checked December 20, 2026 | [New graduate RN programs](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=open-data&utm_campaign=residency-2027#application-dates) |
 
+For the open jobs themselves, two lists are rebuilt every day: [new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs) and [nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships).
+
 ## Top 15 US States by CMS Hospital RN Hourly Wage
 
 | State | RN Avg Hourly | LPN Avg Hourly | Nursing Aide Avg | Reporting Hospitals |
