@@ -1,0 +1,9 @@
+title: "US nursing pay and staffing data"
+description: "Hourly pay of registered nurses, LPNs and nursing assistants at US hospitals, Nurse Licensure Compact status of each state, and open nursing jobs by health system."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /us-nursing-pay-and-staffing-data
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
