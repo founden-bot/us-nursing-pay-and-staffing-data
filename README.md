@@ -19,6 +19,7 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
 |---|---|---|
 | [data/state-hospital-rn-wages.csv](data/state-hospital-rn-wages.csv) | State-by-state CMS hospital RN, LPN, nursing aide, and MA hourly wages & paid hours | [Hospital Nurse Pay by Facility](https://nursingjobs.now/hospital-nurse-pay) |
 | [data/nurse-compact-states.csv](data/nurse-compact-states.csv) | 50-state & territory Nurse Licensure Compact (eNLC) enactment status and nursing boards | [Transfer Nursing License by State](https://nursingjobs.now/transfer-nursing-license) |
+| [data/nurse-license-reactivation-by-state.csv](data/nurse-license-reactivation-by-state.csv) | All 50 states & DC RN/LPN license reactivation triggers, CEU hours, board fees, and temp permits | [Reactivate a Nursing License by State](https://nursingjobs.now/reactivate-nursing-license) |
 | [data/travel-nurse-weekly-pay-by-state.csv](data/travel-nurse-weekly-pay-by-state.csv) | Live 51-state/DC travel nurse gross weekly pay medians & IQR from 9,613 open assignments | [Travel Nurse Pay Benchmarks](https://nursingjobs.now/travel-nurse-pay) |
 | [data/travel-nurse-weekly-pay-by-specialty.csv](data/travel-nurse-weekly-pay-by-specialty.csv) | Live 31-specialty travel nurse gross weekly pay medians & IQR (ICU, ER, OR, L&D, Telemetry, Med-Surg) | [Travel Nurse Pay JSON API](https://nursingjobs.now/travel-nurse-pay.json) |
 | [data/travel-nurse-weekly-pay-by-agency.csv](data/travel-nurse-weekly-pay-by-agency.csv) | Live US travel nurse gross weekly pay medians & open contract counts across participating staffing agencies | [Highest-Paying Travel Nurse Agencies (Jan 2027)](https://nursingjobs.now/2027/travel-nurse-agencies-highest-paying-2027) |
@@ -73,6 +74,7 @@ Explore hospital-by-hospital hourly pay and live posted RN, LPN, NP, CRNA, and C
 ## Free Interactive US Nursing Tools
 
 - [January 2027 Travel Nurse Offer Check (RN & LPN Pay-Package Verifier + Shareable Card)](https://nursingjobs.now/travel-nurse-offer-check) (also available via MCP tool `check_travel_nurse_offer`)
+- [How to Reactivate a Nursing License by State (51 US Boards + 14 Refresher Courses)](https://nursingjobs.now/reactivate-nursing-license) (also available via MCP tool `check_nurse_license_reactivation`)
 - [RN Compact License Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder)
 - [Travel Nurse Stipend & Weekly Pay Calculator](https://nursingjobs.now/calculators/travel-nurse-stipend-calculator)
 - [US Nursing Pay Calculator](https://nursingjobs.now/healthcare-pay-calculator)
@@ -140,8 +142,8 @@ Live, nightly-refreshed US nursing compensation and hiring hubs built on these o
 ## Live Feeds, Syndication & Weekly Briefing
 
 - **Free US Nursing XML Job Feed (Indeed XML format, refreshed nightly):** https://nursingjobs.now/job-feed
-- **RSS Feed — Newest US Nursing Jobs with Posted Pay:** https://nursingjobs.now/rss/jobs.xml
-- **RSS Feed — Daily US Nursing Pay by Specialty & State (CC BY 4.0):** https://nursingjobs.now/rss/pay-posts.xml
+- **RSS Feed  -  Newest US Nursing Jobs with Posted Pay:** https://nursingjobs.now/rss/jobs.xml
+- **RSS Feed  -  Daily US Nursing Pay by Specialty & State (CC BY 4.0):** https://nursingjobs.now/rss/pay-posts.xml
 - **Weekly US Nursing Market & Pay Podcast (English & Spanish RSS):** https://nursingjobs.now/podcast (`https://nursingjobs.now/podcast.xml`, `https://nursingjobs.now/es/podcast.xml`)
 - **January 2027 US Nursing Pay Hubs:**
   - [21-Agency Travel Nurse Weekly Pay Tracker](https://nursingjobs.now/travel-nurse-pay)
