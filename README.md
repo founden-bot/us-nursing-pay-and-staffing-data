@@ -23,7 +23,8 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
 | [data/travel-nurse-weekly-pay-by-specialty.csv](data/travel-nurse-weekly-pay-by-specialty.csv) | Live 31-specialty travel nurse gross weekly pay medians & IQR (ICU, ER, OR, L&D, Telemetry, Med-Surg) | [Travel Nurse Pay JSON API](https://nursingjobs.now/travel-nurse-pay.json) |
 | [data/travel-nurse-weekly-pay-by-agency.csv](data/travel-nurse-weekly-pay-by-agency.csv) | Live US travel nurse gross weekly pay medians & open contract counts across participating staffing agencies | [Highest-Paying Travel Nurse Agencies (Jan 2027)](https://nursingjobs.now/2027/travel-nurse-agencies-highest-paying-2027) |
 | [data/top-us-nursing-employers-live.csv](data/top-us-nursing-employers-live.csv) | Top 100 US hospitals, health systems, federal boards & travel agencies ranked by live open US nursing roles | [US Nursing Employers Directory](https://nursingjobs.now/employers) |
-| [data/nurse-residency-applications-2027.csv](data/nurse-residency-applications-2027.csv) | Eight application windows across five US hospital programs, checked December 20, 2026 | [New graduate RN programs](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=open-data&utm_campaign=residency-2027#application-dates) |
+| [data/nurse-residency-applications-2027.csv](data/nurse-residency-applications-2027.csv) | 88 application windows at 41 US hospitals and health systems in 24 states: first day, last day and start date, checked December 25, 2026 | [New graduate RN programs](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=open-data&utm_campaign=residency-2027#application-dates) |
+| [data/nurse-externship-applications-2027.csv](data/nurse-externship-applications-2027.csv) | 16 application windows for summer 2027 nurse externships at 15 hospitals in 10 states, checked December 25, 2026 | [Nurse externship programs](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=open-data&utm_campaign=externship-2027#application-dates) |
 
 For the open jobs themselves, two lists are rebuilt every day: [new grad nurse jobs and residencies for 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs) and [nurse externships and student nurse jobs for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships).
 
@@ -115,11 +116,13 @@ claude mcp add --transport http nursingjobs-now https://nursingjobs.now/api/mcp
 
 Archived snapshot (CC BY 4.0): [https://doi.org/10.5281/zenodo.25371233](https://doi.org/10.5281/zenodo.25371233) ([Zenodo record 25371233](https://zenodo.org/records/25371233)).
 
-## When to apply for a 2027 nurse residency
+## When to apply for a 2027 nurse residency or externship
 
-Two Dallas programs that start in July take applications in January. Children’s Health lists January 18 to 27. UT Southwestern lists January 25 to February 5. The [application calendar CSV](data/nurse-residency-applications-2027.csv) separates dates to apply from dates to start, so students can sort by the deadline that matters to them. It also covers St. Jude in Memphis, Renown Health in Reno and Children’s Hospital Colorado.
+Many hospitals take applications for only a few days, months before the start. Kaiser Permanente in Northern California: January 3 to 5. Children's Health in Dallas: January 18 to 27. Baylor Scott & White: February 1 to 21. Northwell Health's summer externship: January 3 to 8. Seventeen VA health care systems are in the files too, some with the same days every year.
 
-Each row names the hospital’s source and the day we checked it. This snapshot covers published schedules. Some programs may have no open listings yet. Confirm local cutoffs with the program before submitting. For current jobs, use the [hospital residency directory](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=open-data&utm_campaign=residency-2027#application-dates).
+The [residency file](data/nurse-residency-applications-2027.csv) and the [externship file](data/nurse-externship-applications-2027.csv) keep the days to apply apart from the start date, so you can sort by deadline. Each row names the hospital's own page it was read on and the day it was checked. An empty cell means that the page gives no such day.
+
+The files are a snapshot. The calendar itself is kept up to date and can be read by month on GitHub ([residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs/blob/main/application-dates.md), [externships](https://github.com/founden-bot/Summer-2027-Nurse-Externships/blob/main/application-dates.md)), or as a calendar feed for Google Calendar, Apple Calendar and Outlook: `https://nursingjobs.now/api/nurse-residencies/dates.ics` for residencies, with `?kind=externship` for externships. Confirm the day and the hour on the hospital's page before you count on it.
 
 ## January 2027 US Nursing Hiring Surge Benchmarks
 
