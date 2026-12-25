@@ -1,0 +1,52 @@
+state_code,state_name,board_of_nursing,lapse_trigger_years,lapse_trigger_kind,refresher_required,ceu_hours,typical_fee_usd,temp_clinical_permit,verified_date,guide_url
+AK,AK,Alaska Board of Nursing,5,refresher,conditional,30,300,not stated,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ak
+AL,AL,Alabama Board of Nursing,,ceus,,24,250,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/al
+AR,AR,Arkansas State Board of Nursing,5,refresher,conditional,20,100,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ar
+AZ,AZ,Arizona State Board of Nursing,5,refresher,conditional,,160,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/az
+CA,CA,California Board of Registered Nursing,8,exam,no,30,280,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ca
+CO,CO,Colorado Board of Nursing,5,refresher,conditional,20,,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/co
+CT,CT,Connecticut Department of Public Health,3,refresher,conditional,,180,no,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ct
+DC,DC,District of Columbia Board of Nursing,5,board,conditional,,,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/dc
+DE,DE,Delaware Board of Nursing,5,refresher,conditional,30,272,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/de
+FL,FL,Florida Board of Nursing,2,exam,conditional,24,240,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/fl
+GA,GA,Georgia Board of Nursing,4,refresher,conditional,30,90,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ga
+HI,HI,Hawaii Board of Nursing,2,board,conditional,,226,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/hi
+IA,IA,Iowa Board of Nursing,5,refresher,conditional,36,175,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ia
+ID,ID,Idaho Board of Nursing,3,board,,,35,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/id
+IL,IL,Illinois Department of Financial and Professional Regulation,5,refresher,conditional,20,50,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/il
+IN,IN,Indiana State Board of Nursing,,,,,50,no,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/in
+KS,KS,Kansas State Board of Nursing,5,refresher,conditional,30,150,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ks
+KY,KY,Kentucky Board of Nursing,1,ceus,,120,135,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ky
+LA,LA,Louisiana State Board of Nursing,4,refresher,conditional,15,100,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/la
+MA,MA,Massachusetts Board of Registration in Nursing,,,,15,177,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ma
+MD,MD,Maryland Board of Nursing,5,refresher,conditional,,191,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/md
+ME,ME,Maine State Board of Nursing,,,,,85,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/me
+MI,MI,Michigan Board of Nursing,3,board,conditional,25,,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/mi
+MN,MN,Minnesota Board of Nursing,5,refresher,conditional,60,105,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/mn
+MO,MO,Missouri State Board of Nursing,3,exam,,,50,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/mo
+MS,MS,Mississippi Board of Nursing,5,refresher,conditional,20,100,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ms
+MT,MT,Montana Board of Nursing,2,exam,,,100,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/mt
+NC,NC,North Carolina Board of Nursing,5,refresher,conditional,30,,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/nc
+ND,ND,North Dakota Board of Nursing,4,refresher,conditional,12,220,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/nd
+NE,NE,Nebraska Department of Health and Human Services,5,refresher,conditional,20,123,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ne
+NH,NH,New Hampshire Board of Nursing,5,refresher,conditional,30,120,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/nh
+NJ,NJ,New Jersey Board of Nursing,5,refresher,conditional,30,100,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/nj
+NM,NM,New Mexico Board of Nursing,4,refresher,conditional,30,200,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/nm
+NV,NV,Nevada State Board of Nursing,5,refresher,conditional,30,100,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/nv
+NY,NY,New York State Education Department,,,,,73,no,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ny
+OH,OH,Ohio Board of Nursing,2,ceus,,24,,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/oh
+OK,OK,Oklahoma Board of Nursing,5,refresher,conditional,24,115,no,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ok
+OR,OR,Oregon State Board of Nursing,0.25,ceus,no,60,260,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/or
+PA,PA,Pennsylvania State Board of Nursing,5,refresher,conditional,30,130,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/pa
+RI,RI,Rhode Island Board of Nurse Registration and Nursing Education,,none,conditional,10,135,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ri
+SC,SC,South Carolina State Board of Nursing,5,refresher,conditional,30,60,not stated,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/sc
+SD,SD,South Dakota Board of Nursing,6,refresher,conditional,,165,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/sd
+TN,TN,Tennessee Board of Nursing,5,refresher,conditional,10,110,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/tn
+TX,TX,Texas Board of Nursing,4,refresher,conditional,20,188,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/tx
+UT,UT,Utah Division of Occupational and Professional Licensing,5,refresher,conditional,30,,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/ut
+VA,VA,Virginia Board of Nursing,2,ceus,conditional,30,225,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/va
+VT,VT,Vermont Board of Nursing,5,refresher,conditional,20,,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/vt
+WA,WA,Washington Nursing Care Quality Assurance Commission,3,refresher,conditional,8,258,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/wa
+WI,WI,Wisconsin Board of Nursing,5,refresher,conditional,,98,yes,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/wi
+WV,WV,West Virginia Board of Examiners for Registered Professional Nurses,,ceus,,12,115,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/wv
+WY,WY,Wyoming State Board of Nursing,5,refresher,conditional,30,135,,2026-12-25,https://nursingjobs.now/reactivate-nursing-license/wy
