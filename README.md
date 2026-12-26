@@ -7,6 +7,16 @@ Structured, machine-readable US nursing wage benchmarks, Nurse Licensure Compact
 Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, workforce analysts, and AI assistants with attribution to [NursingJobs.Now](https://nursingjobs.now/)).
 
 
+## 2027 Printable Nursing Clinical Cheat Sheets & Pay Audit Checklists (6 Free PDFs)
+
+- **[2027 Nursing Clinical Badge Cards & Pay/Bonus Audit Hub (GitHub Pages)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/)** | **[Interactive Guide & Live Openings on NursingJobs.Now](https://nursingjobs.now/nurse-cheat-sheets?utm_source=github&utm_medium=readme&utm_campaign=jan2027_pdfs)**
+  1. [2027 Travel Nurse Offer & FY2027 GSA Stipend Audit Checklist (PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/travel-nurse-2027-offer-stipend-audit-checklist.pdf) ([Live Offer Check](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=readme))
+  2. [ICU Vasopressor, Sedation Drip & Critical Lab Badge Card (2027 PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/icu-vasopressor-drip-titration-badge-card-2027.pdf) ([Live ICU RN Jobs](https://nursingjobs.now/occupations/icu-nurse?utm_source=github&utm_medium=readme))
+  3. [ER Triage (ESI), RSI & Code Blue Pocket Reference Card (2027 PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/er-rsi-code-blue-triage-pocket-card-2027.pdf) ([Live ER RN Jobs](https://nursingjobs.now/occupations/er-nurse?utm_source=github&utm_medium=readme))
+  4. [2027 Hospital Sign-On Bonus & Contract Clawback Audit Checklist (PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/hospital-sign-on-bonus-clawback-checklist-2027.pdf) ([Sign-On Bonus Jobs](https://nursingjobs.now/sign-on-bonus-jobs?utm_source=github&utm_medium=readme))
+  5. [2027 New-Grad RN Residency Timeline & SBAR Shift Handoff Sheet (PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/new-grad-rn-residency-2027-sbar-handoff-sheet.pdf) ([2027 Residency Cohorts](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=readme))
+  6. [2027 LPN, NP & CRNA Hourly Pay & NLC Compact License Reference (PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/lpn-np-crna-2027-pay-compact-renewal-card.pdf) ([51-State License Renewal](https://nursingjobs.now/nursing-license-renewal-2027?utm_source=github&utm_medium=readme))
+
 ## Latest Release: January 2027 Winter-Surge & Compact-State Pay (EN/ES)
 
 - **[January 2027 US Travel Nurse Winter-Surge & eNLC Compact-State Pay Benchmarks (EN/ES)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/january-2027-winter-surge-compact-pay/)** (`january-2027-winter-surge-compact-pay/`): 37,263 live RN/LPN travel contracts across 88 agencies & 51 states/DC joined with 40-state eNLC compact status, 34 specialties, and Spanish bilingual pay guides ([Offer Check](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-winter-surge) | [En Espanol](https://nursingjobs.now/es?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-winter-surge)).
