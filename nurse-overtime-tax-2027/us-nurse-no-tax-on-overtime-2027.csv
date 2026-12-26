@@ -1,0 +1,52 @@
+state_code,state_name,bls_rn_median_hr,bls_lpn_median_hr,bls_cna_median_hr,typical_nurse_state_tax_pct,state_ot_conformity_2026_2027,state_ot_cap_usd,rn_sample_ot_deduction_8h_wk_usd,rn_sample_fed_tax_saved_22pct_usd,rn_sample_state_tax_saved_usd,state_summary_en
+AL,Alabama,37.06,27.42,16.41,5,partial-state-relief,1000,7116,1566,50,"Separate Alabama state overtime premium deduction up to $1,000 (Act 2026-604)."
+AK,Alaska,52.64,38.85,22.29,0,no-wage-tax,,10107,2224,0,No state personal income tax on W-2 nursing wages or overtime.
+AZ,Arizona,47.84,37.05,21.53,2.5,conforms-or-matches,,9185,2021,230,Enacted matching state subtraction mirroring IRC 225 overtime deduction.
+AR,Arkansas,37.95,27.22,16.55,3.9,decoupled-or-agi,,7288,1603,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+CA,California,67.44,38.34,22.9,9.3,decoupled-or-agi,,10600,2332,0,Static pre-OBBBA conformity; California taxes 100% of overtime (and CA daily OT >8h under 40h/wk is not federal FLSA).
+CO,Colorado,48.2,35.52,22.78,4.4,decoupled-or-agi,,9254,2036,0,Passed HB 25-1296 requiring state add-back of the federal overtime deduction starting 2026.
+CT,Connecticut,49.39,35.43,21.53,5.5,decoupled-or-agi,,9485,2087,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+DE,Delaware,47.85,33.03,20.21,6.6,decoupled-or-agi,,9189,2022,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+DC,District of Columbia,49.3,36.42,22.93,8.5,decoupled-or-agi,,9466,2083,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+FL,Florida,40.48,29.7,18.03,0,no-wage-tax,,7772,1710,0,No state personal income tax on W-2 nursing wages or overtime.
+GA,Georgia,44.98,29.82,18.12,5.19,partial-state-relief,1750,8636,1900,91,"Decoupled from federal IRC 225; separate Georgia state overtime exclusion up to $1,750 (HB 463)."
+HI,Hawaii,65.54,34.2,21.8,8.25,decoupled-or-agi,,11100,2442,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+ID,Idaho,44.45,30.67,18.58,5.3,conforms-or-matches,,8536,1878,452,Federal taxable-income base; confirm annual Idaho legislative conformity.
+IL,Illinois,46.15,36.06,22.1,4.95,decoupled-or-agi,,8859,1949,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+IN,Indiana,40.14,31.6,18.43,2.9,conforms-or-matches,,7707,1696,224,Enacted legislative alignment adopting the overtime deduction for 2026.
+IA,Iowa,37.8,30.11,18.92,3.8,conforms-or-matches,,7258,1597,276,Rolling conformity to federal taxable income; verify Iowa DOR 2026 instructions.
+KS,Kansas,38.14,29.69,18.27,5.58,decoupled-or-agi,,7323,1611,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+KY,Kentucky,38.96,29.07,18.45,3.5,decoupled-or-agi,,7480,1646,0,HB 757 updated conformity while expressly excluding the federal overtime deduction.
+LA,Louisiana,38.57,27.63,14.67,3,decoupled-or-agi,,7407,1630,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+ME,Maine,41.82,35.19,22.63,7.15,decoupled-or-agi,,8029,1766,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+MD,Maryland,47.98,35.89,20.79,4.75,decoupled-or-agi,,9212,2027,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+MA,Massachusetts,50.27,38.57,22.44,5,decoupled-or-agi,,9654,2124,0,Fixed conformity date prior to OBBBA (TIR 26-4); Massachusetts taxes overtime wages in full.
+MI,Michigan,45.34,31.47,19.03,4.25,conforms-or-matches,,8705,1915,370,Enacted state overtime deduction starting tax year 2026 (2026 to 2028).
+MN,Minnesota,48.8,30.65,22.44,6.8,decoupled-or-agi,,9370,2061,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+MS,Mississippi,37.06,24.14,15.15,4,decoupled-or-agi,,7116,1566,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+MO,Missouri,39.32,29.58,18.11,4.7,decoupled-or-agi,,7549,1661,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+MT,Montana,41,29.91,19.67,5.9,decoupled-or-agi,,7872,1732,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+NE,Nebraska,40.74,30.13,19.23,4.55,decoupled-or-agi,,7822,1721,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+NV,Nevada,49.84,36.62,21.87,0,no-wage-tax,,9569,2105,0,No state personal income tax on W-2 nursing wages or overtime.
+NH,New Hampshire,47.93,37.07,23.02,0,no-wage-tax,,9201,2024,0,No state personal income tax on W-2 nursing wages or overtime.
+NJ,New Jersey,51.2,36.13,22.52,6.37,decoupled-or-agi,,9830,2163,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+NM,New Mexico,45.36,28.52,18.94,4.9,decoupled-or-agi,,8709,1916,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+NY,New York,52.62,32.3,23.36,5.5,decoupled-or-agi,,10103,2223,0,Starts from federal AGI (Form IT-225); federal below-the-line overtime deduction does not reduce NY tax.
+NC,North Carolina,40.56,30.42,18.49,3.99,decoupled-or-agi,,7788,1713,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+ND,North Dakota,38.81,29.95,22.03,1.95,conforms-or-matches,,7453,1640,145,Rolling federal taxable-income state; generally flows through to state return.
+OH,Ohio,39.67,29.78,18.76,2.75,decoupled-or-agi,,7619,1676,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+OK,Oklahoma,39.87,28.04,17.27,4.5,decoupled-or-agi,,7653,1684,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+OR,Oregon,62.02,38.69,23.96,8.75,conforms-or-matches,,11408,2510,998,Rolling federal taxable-income state; verify final Oregon DOR 2026 guidance.
+PA,Pennsylvania,46.36,30.74,21.44,3.07,decoupled-or-agi,,8901,1958,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+RI,Rhode Island,48.39,38.51,22.33,4.75,decoupled-or-agi,,9293,2044,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+SC,South Carolina,39.6,29.72,17.9,6.2,decoupled-or-agi,,7603,1673,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+SD,South Dakota,37.53,25.36,18.65,0,no-wage-tax,,7208,1586,0,No state personal income tax on W-2 nursing wages or overtime.
+TN,Tennessee,39.18,28.31,18.27,0,no-wage-tax,,7523,1655,0,No state personal income tax on W-2 nursing wages or overtime.
+TX,Texas,46.14,29.92,18.03,0,no-wage-tax,,8859,1949,0,No state personal income tax on W-2 nursing wages or overtime.
+UT,Utah,40.67,30.4,19.15,4.55,decoupled-or-agi,,7811,1718,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+VT,Vermont,46.86,33.62,22.66,6.6,decoupled-or-agi,,8997,1979,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+VA,Virginia,45,31.21,20.77,5.75,decoupled-or-agi,,8640,1901,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+WA,Washington,59.71,39.98,23.65,0,no-wage-tax,,11466,2523,0,No state personal income tax on W-2 nursing wages or overtime.
+WV,West Virginia,38.52,26.61,17.66,4.82,decoupled-or-agi,,7396,1627,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+WI,Wisconsin,45.93,30.65,21.7,5.3,decoupled-or-agi,,8817,1940,0,Starts from federal AGI or fixed conformity; below-the-line federal deduction typically does not lower state tax unless state law conforms.
+WY,Wyoming,40.27,30.51,18.83,0,no-wage-tax,,7734,1701,0,No state personal income tax on W-2 nursing wages or overtime.
