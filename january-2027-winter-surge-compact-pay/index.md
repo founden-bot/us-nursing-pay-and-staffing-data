@@ -6,6 +6,9 @@ layout: default
 
 # US Nursing January 2027 Winter-Surge Travel Pay, Hospital Wages & eNLC Compact-State Benchmarks (English & Espanol)
 
+> **Branded PDF Report (CC BY 4.0):** [Download the January 2027 US Hospital Winter-Census RN, LPN, CNA & Travel Nurse Pay Report (PDF)](./nursingjobsnow-january-2027-winter-census-nurse-pay-report.pdf) | [Get free RN, LPN, CNA & Travel Nurse job alerts by state](https://nursingjobs.now/job-alerts?utm_source=githubpages&utm_medium=dataset&utm_campaign=q1_2027_winter_census)
+
+
 Live-measured US nursing compensation dataset published under **CC BY 4.0** by [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-winter-surge), built from nightly direct reads of US hospital career portals and 88 staffing agencies (measured **2026-12-25**).
 
 ## Headline Live Figures (Measured 2026-12-25)
