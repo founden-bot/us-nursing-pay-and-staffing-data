@@ -5,6 +5,9 @@ layout: default
 
 # Salarios de Enfermeria en EE. UU. (Enero 2027): RN, LPN, CNA Bilingue y Estados Compact (eNLC)
 
+> **Informe completo en PDF (CC BY 4.0):** [Descargar el Informe de Salarios de Enfermeria Enero 2027 (RN, LPN, CNA y Travel, PDF)](./nursingjobsnow-january-2027-winter-census-nurse-pay-report.pdf) | [Recibir alertas gratuitas de empleo por estado](https://nursingjobs.now/job-alerts?utm_source=githubpages&utm_medium=dataset_es&utm_campaign=q1_2027_winter_census)
+
+
 Datos abiertos (licencia **CC BY 4.0**) recopilados cada noche desde los portales oficiales de hospitales estadounidenses y 88 agencias de enfermeria por [NursingJobs.Now](https://nursingjobs.now/es?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-es-nurses) (medicion: **2026-12-25**).
 
 ## Cifras Reales en Vivo (Enero 2027)
