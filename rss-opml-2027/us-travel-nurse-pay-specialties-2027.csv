@@ -1,0 +1,35 @@
+specialty_slug,specialty_name,open_travel_jobs,jobs_with_pay,agencies,p25_weekly_usd,median_weekly_usd,p75_weekly_usd
+telemetry-nurse,Telemetry nurse,5942,5150,21,1917,2120.5,2307
+er-nurse,Emergency room nurse,5479,4866,21,1951,2160,2366.75
+icu-nurse,ICU nurse,5391,4757,21,1975,2203,2477
+med-surg-nurse,Med-surg nurse,4670,4046,20,1859,2058.5,2273
+or-nurse,Operating room nurse,3228,2828,21,2160,2398,2667
+registered-nurse,Registered nurse,2989,2528,21,1876,2075,2304
+labor-and-delivery-nurse,Labor and delivery nurse,1861,1738,20,2073.25,2380,2759
+cath-lab-nurse,Cath lab nurse,1542,1383,21,2377.5,2540,2809.5
+pacu-nurse,PACU nurse,857,779,21,1910.5,2171,2420
+licensed-practical-nurse,Licensed practical nurse,786,633,20,1271,1435,1580
+rn-case-manager,RN case manager,670,639,19,2091,2364,2647.5
+oncology-nurse,Oncology nurse,649,555,19,1945,2166,2412
+home-health-nurse,Home health nurse,610,406,17,2067.25,2264.5,2518.75
+nicu-nurse,NICU nurse,539,467,20,2014.5,2271,2521
+psychiatric-nurse,Psychiatric nurse,510,451,20,1790,1990,2153
+certified-nursing-assistant,Certified nursing assistant,380,297,11,893,1013,1159
+pediatric-nurse,Pediatric nurse,358,294,18,2011.25,2264.5,2480.5
+endoscopy-nurse,Endoscopy nurse,291,273,17,2031,2288,2576
+mother-baby-nurse,Mother-baby nurse,254,234,18,1617,1976,2318.75
+ambulatory-care-nurse,Clinic nurse,219,211,16,1847.5,2142,2348.5
+infusion-nurse,Infusion nurse,150,136,16,2213,2446,2626
+dialysis-nurse,Dialysis nurse,133,123,19,1861,2053,2140
+wound-care-nurse,Wound care nurse,102,94,16,2187,2392,2578.75
+hospice-nurse,Hospice nurse,98,90,14,1973,2088,2409
+nurse-supervisor,Nurse supervisor,92,78,12,2219.75,2538.5,2704.75
+crna,Certified registered nurse anesthetist,71,42,1,5565,6530,7060
+nurse-manager,Nurse manager,58,54,13,2513,2966.5,3298.75
+nurse-practitioner,Nurse practitioner,53,27,3,2776,3550,3950
+charge-nurse,Charge nurse,18,18,5,1961.5,2104,2581.5
+patient-care-technician,Patient care technician,17,16,4,895.75,972.5,1008
+medication-aide,Medication aide,10,8,4,1073,1146,1308.5
+neonatal-nurse-practitioner,Neonatal nurse practitioner,8,8,2,4064,4150.5,4223
+dialysis-technician,Dialysis technician,6,6,6,1005,1066.5,1122.75
+nurse-educator,Nurse educator,5,5,2,3287,3360,3422
