@@ -1,0 +1,5 @@
+track_slug,track_label,currency,unit,median_hourly_usd,typical_low_usd,typical_high_usd,rate_samples,employers_reporting,open_jobs_total,measured_at
+nurses,Registered Nurses & LPNs / LVNs,USD,per hour,45,40,80,32496,1258,248672,2026-12-25T06:58:06.256664+00:00
+nurse-practitioners,"Nurse Practitioners, CRNAs & APRNs",USD,per hour,75,65,150,2998,316,18263,2026-12-25T06:58:06.256664+00:00
+nursing-assistants,"CNAs, Patient Care Techs & Nurse Externs",USD,per hour,20,20,30,9095,860,32067,2026-12-25T06:58:06.256664+00:00
+ai-training,Clinical AI Training for Nurses,USD,per hour,90,70,160,122,9,298,2026-12-25T06:58:06.256664+00:00
