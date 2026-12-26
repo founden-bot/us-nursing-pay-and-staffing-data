@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25644361.svg)](https://doi.org/10.5281/zenodo.25644361)
+
 # 2027 US Hospital Nurse Pay, Shift Differentials, CNA-to-RN Bridge & License Transfer Dataset (English & Spanish)
 
 Open, CC BY 4.0 dataset published by **[NursingJobs.Now](https://nursingjobs.now)** covering all 50 US states and Washington, DC for staff RNs, travel nurses, LPNs/LVNs, and CNAs (including bilingual Spanish/English US healthcare workers).
