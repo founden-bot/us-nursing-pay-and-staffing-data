@@ -1,0 +1,52 @@
+state_code,state_name,nlc_compact_status,nlc_note,open_travel_jobs,jobs_with_posted_pay,agencies_reporting,weekly_pay_p25_usd,weekly_pay_median_usd,weekly_pay_p75_usd,measured_at
+AK,Alaska,none,No pending NLC legislation.,267,230,19,2363,2571,2869,2026-12-25
+MA,Massachusetts,enacted,NLC enacted: Awaiting implementation.,1123,1101,19,2300,2535,2783,2026-12-25
+VT,Vermont,member,Enacted NLC.,260,250,19,2270,2493,2825,2026-12-25
+CA,California,none,No pending NLC legislation.,3070,2763,21,2261,2492,2802,2026-12-25
+RI,Rhode Island,member,Enacted NLC.,67,65,13,2248,2470,2660,2026-12-25
+DE,Delaware,member,Enacted NLC.,51,44,11,2095,2435,2858,2026-12-25
+OR,Oregon,none,No pending NLC legislation.,474,443,18,2208,2427,2638,2026-12-25
+CT,Connecticut,member,Enacted NLC.,471,431,17,2235,2412,2771,2026-12-25
+MN,Minnesota,none,No pending NLC legislation.,390,369,15,2131,2375,2685,2026-12-25
+SD,South Dakota,member,Enacted NLC.,242,228,15,1951,2366,2606,2026-12-25
+NH,New Hampshire,member,Enacted NLC.,543,523,19,2141,2364,2649,2026-12-25
+MT,Montana,member,Enacted NLC.,316,277,20,2124,2360,2531,2026-12-25
+NV,Nevada,none,No pending NLC legislation.,150,136,17,2179,2349,2553,2026-12-25
+ME,Maine,member,Enacted NLC.,403,391,17,2199,2347,2613,2026-12-25
+NY,New York,none,No pending NLC legislation.,1597,1199,21,2165,2344,2593,2026-12-25
+IL,Illinois,none,No pending NLC legislation.,1282,1159,19,2131,2327,2527,2026-12-25
+DC,District of Columbia,pending,Pending legislation for NLC: B69.,172,149,11,2040,2294,2560,2026-12-25
+ND,North Dakota,member,Enacted NLC.,260,228,17,2058,2293,2586,2026-12-25
+WA,Washington,member,Enacted NLC.,1104,1038,20,2115,2288,2490,2026-12-25
+WI,Wisconsin,member,Enacted NLC.,1098,939,19,2136,2285,2493,2026-12-25
+NJ,New Jersey,member,Enacted NLC.,713,584,19,2115,2281,2482,2026-12-25
+WV,West Virginia,member,Enacted NLC.,462,442,17,2128,2279,2479,2026-12-25
+NE,Nebraska,member,Enacted NLC.,294,282,19,2119,2275,2471,2026-12-25
+HI,Hawaii,none,No pending NLC legislation.,192,189,15,1867,2243,2560,2026-12-25
+CO,Colorado,member,Enacted NLC.,972,906,21,1978,2227,2495,2026-12-25
+ID,Idaho,member,Enacted NLC.,198,176,18,2082,2227,2499,2026-12-25
+MD,Maryland,member,Enacted NLC.,526,498,18,2060,2224,2460,2026-12-25
+IA,Iowa,member,Enacted NLC.,795,716,20,2080,2204,2422,2026-12-25
+MI,Michigan,pending,Pending legislation for NLC: HB 4246.,684,613,19,2012,2192,2428,2026-12-25
+AZ,Arizona,member,Enacted NLC.,1211,1073,20,2050,2178,2360,2026-12-25
+PA,Pennsylvania,member,Enacted NLC.,939,778,20,1997,2171,2394,2026-12-25
+NM,New Mexico,member,Enacted NLC.,488,456,20,1984,2160,2419,2026-12-25
+WY,Wyoming,member,Enacted NLC.,122,112,15,2028,2158,2433,2026-12-25
+OK,Oklahoma,member,Enacted NLC.,677,554,19,1884,2137,2381,2026-12-25
+IN,Indiana,member,Enacted NLC.,819,734,19,1969,2134,2369,2026-12-25
+MO,Missouri,member,Enacted NLC.,1005,894,19,1941,2127,2395,2026-12-25
+OH,Ohio,member,Enacted NLC.,1291,1154,21,1965,2124,2374,2026-12-25
+KS,Kansas,member,Enacted NLC.,561,420,19,1948,2107,2326,2026-12-25
+KY,Kentucky,member,Enacted NLC.,769,661,19,1906,2100,2331,2026-12-25
+VA,Virginia,member,Enacted NLC.,1439,1273,21,1960,2099,2313,2026-12-25
+NC,North Carolina,member,Enacted NLC.,2036,1640,22,1890,2000,2172,2026-12-25
+TN,Tennessee,member,Enacted NLC.,1183,1051,19,1803,1983,2226,2026-12-25
+GA,Georgia,member,Enacted NLC.,1512,1103,22,1793,1969,2169,2026-12-25
+LA,Louisiana,member,Enacted NLC.,380,266,18,1800,1960,2171,2026-12-25
+AR,Arkansas,member,Enacted NLC.,222,200,18,1785,1949,2173,2026-12-25
+SC,South Carolina,member,Enacted NLC.,751,633,22,1809,1926,2148,2026-12-25
+UT,Utah,member,Enacted NLC.,130,120,18,1746,1918,2222,2026-12-25
+FL,Florida,member,Enacted NLC.,1810,1594,21,1713,1902,2148,2026-12-25
+AL,Alabama,member,Enacted NLC.,329,255,19,1782,1891,2076,2026-12-25
+TX,Texas,member,Enacted NLC.,3122,2776,22,1693,1876,2144,2026-12-25
+MS,Mississippi,member,Enacted NLC.,255,195,16,1707,1822,1903,2026-12-25
