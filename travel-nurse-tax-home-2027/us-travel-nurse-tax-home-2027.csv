@@ -1,0 +1,52 @@
+state_code,state_name,tax_type,typical_nurse_rate_pct,top_rate_pct,reciprocity_with,exempts_all_nonresidents,reciprocity_form,nlc_compact_member,std_gsa_weekly_usd,max_gsa_weekly_usd,top_gsa_destination,note_en
+AL,Alabama,graduated,5,5,,false,,true,1267,1540,Huntsville,Graduated 2% to 5%; nonresident return required for Alabama wages.
+AK,Alaska,none,0,0,,false,,false,1267,1267,Standard County Rate,No state personal income tax on W-2 nursing wages.
+AZ,Arizona,flat,2.5,2.5,,false,,true,1267,2184,Sedona,"2.5% flat rate; reverse-credit agreements with CA, IN, OR, and VA (still file in both states)."
+AR,Arkansas,graduated,3.9,3.9,,false,,true,1267,1281,Hot Springs,Top rate 3.9%; nonresident return required for Arkansas travel contracts.
+CA,California,graduated,9.3,13.3,,false,,false,1267,2625,Santa Monica,High-bracket graduated tax (9.3% near $80k; 13.3% top) plus SDI; strict audit scrutiny on stipends.
+CO,Colorado,flat,4.4,4.4,,false,,true,1267,3577,Aspen,4.4% flat income tax; nonresident return required for Colorado travel work.
+CT,Connecticut,graduated,5.5,6.99,,false,,true,1267,1694,Bridgeport / Danbury,Graduated up to 6.99%; nonresident return required when working in Connecticut.
+DE,Delaware,graduated,6.6,6.6,,false,,true,1267,1407,Wilmington,Graduated up to 6.6% over $60k; nonresident return required.
+DC,District of Columbia,graduated,8.5,10.75,ALL_50_STATES,true,Form D-4A,false,1267,2065,District of Columbia,Exempts nonresidents from all 50 states via Form D-4A; pay income tax only to your home state.
+FL,Florida,none,0,0,,false,,true,1267,3283,Key West,No state personal income tax; popular NLC compact tax-home state.
+GA,Georgia,flat,5.19,5.19,,false,,true,1267,1918,Atlanta,Flat 5.19% rate for 2026 (scheduled phase-down toward 4.99%); nonresident return required.
+HI,Hawaii,graduated,8.25,11,,false,,false,1267,1267,Standard County Rate,Graduated up to 11.0%; nonresident return required for Hawaii travel contracts.
+ID,Idaho,flat,5.3,5.3,,false,,true,1267,2772,Sun Valley / Ketchum,Flat 5.3% income tax; nonresident return required for Idaho assignments.
+IL,Illinois,flat,4.95,4.95,IA;KY;MI;WI,false,Form IL-W-5-NR,false,1267,1694,East St. Louis / O'Fallon / Fairview Heights,"Flat 4.95%; withholding reciprocity with IA, KY, MI, and WI."
+IN,Indiana,flat,2.9,2.9,KY;MI;OH;PA;WI,false,Form WH-47,true,1267,1540,Indianapolis / Carmel,"Flat 2.9% state rate for 2027 (plus county tax); reciprocity with KY, MI, OH, PA, and WI."
+IA,Iowa,flat,3.8,3.8,IL,false,Form 44-016,true,1267,1414,Des Moines,Flat 3.8% income tax; withholding reciprocity with Illinois.
+KS,Kansas,graduated,5.58,5.58,,false,,true,1267,1533,Kansas City / Overland Park,Two-bracket 5.2% / 5.58%; nonresident return required.
+KY,Kentucky,flat,3.5,3.5,IL;IN;MI;OH;VA;WV;WI,false,Form 42A809,true,1267,1792,Kenton,"Flat 3.5% (effective 2026); broad reciprocity with IL, IN, MI, OH, VA, WV, and WI."
+LA,Louisiana,flat,3,3,,false,,true,1267,1694,New Orleans,Flat 3.0% income tax; nonresident return required.
+ME,Maine,graduated,7.15,7.15,,false,,true,1267,1603,Bar Harbor / Rockport,Graduated up to 7.15%; nonresident return required for Maine contracts.
+MD,Maryland,graduated,4.75,5.75,DC;PA;VA;WV,false,Form MW 507,true,1267,1764,Baltimore City,"State rate up to 5.75% plus local piggyback tax; reciprocity with DC, PA, VA, and WV."
+MA,Massachusetts,graduated,5,9,,false,,false,1267,2135,Boston / Cambridge,5.0% base rate (9.0% millionaire surtax above $1M); nonresident return required.
+MI,Michigan,flat,4.25,4.25,IL;IN;KY;MN;OH;WI,false,Form MI-W4,false,1267,1638,Detroit,"Flat 4.25%; reciprocity with IL, IN, KY, MN, OH, and WI."
+MN,Minnesota,graduated,6.8,9.85,MI;ND,false,Form MWR,false,1267,1715,Duluth,Graduated up to 9.85% (6.8% near $80k); reciprocity with MI and ND.
+MS,Mississippi,flat,4,4,,false,,true,1267,1498,Oxford,Flat 4.0% on taxable income over $10k; nonresident return required.
+MO,Missouri,graduated,4.7,4.7,,false,,true,1267,1694,St. Louis,Top rate 4.7%; nonresident return required for Missouri assignments.
+MT,Montana,graduated,5.9,5.9,ND,false,Form MW-4,true,1267,1743,Big Sky / West Yellowstone/Gardiner,Top rate 5.9%; withholding reciprocity with North Dakota.
+NE,Nebraska,graduated,4.55,4.55,,false,,true,1267,1456,Omaha,Top rate phasing down to 4.55% in 2026 / 3.99% in 2027; nonresident return required.
+NV,Nevada,none,0,0,,false,,false,1267,1652,Incline Village / Reno / Sparks,No state personal income tax on W-2 nursing wages.
+NH,New Hampshire,none,0,0,,false,,true,1267,1568,Lebanon / Lincoln / West Lebanon,"No state personal income tax (Interest & Dividends tax repealed Jan 1, 2025)."
+NJ,New Jersey,graduated,6.37,10.75,PA,false,Form NJ-165,true,1267,1827,Newark,Graduated up to 10.75% (6.37% near $80k); withholding reciprocity with Pennsylvania.
+NM,New Mexico,graduated,4.9,5.9,,false,,true,1267,2016,Albuquerque,Graduated up to 5.9%; nonresident return required.
+NY,New York,graduated,5.5,10.9,,false,,false,1267,3150,New York City,Graduated 4% to 10.9% (5.5% near $80k); NYC residents also pay city income tax.
+NC,North Carolina,flat,3.99,3.99,,false,,true,1267,1631,Chapel Hill,Flat 3.99% effective 2026; nonresident return required.
+ND,North Dakota,graduated,1.95,2.5,MN;MT,false,Form NDW-R,true,1267,1267,Standard County Rate,Low graduated rate (0% / 1.95% / 2.5%); reciprocity with MN and MT.
+OH,Ohio,flat,2.75,2.75,IN;KY;MI;PA;WV,false,Form IT 4NR,true,1267,1792,Cincinnati,"Flat 2.75% over $26,050 (effective 2026); reciprocity with IN, KY, MI, PA, and WV."
+OK,Oklahoma,graduated,4.5,4.5,,false,,true,1267,1407,Oklahoma City,Top rate 4.5% (effective 2026); nonresident return required.
+OR,Oregon,graduated,8.75,9.9,,false,,false,1267,1729,Portland,High graduated tax (8.75% near $80k; 9.9% top); no state sales tax; nonresident return required.
+PA,Pennsylvania,flat,3.07,3.07,IN;MD;NJ;OH;VA;WV,false,Form REV-419,true,1267,1939,Philadelphia,"Flat 3.07%; reciprocity with IN, MD, NJ, OH, VA, and WV."
+RI,Rhode Island,graduated,4.75,5.99,,false,,true,1267,1687,Providence / Bristol,Graduated up to 5.99%; nonresident return required.
+SC,South Carolina,graduated,6.2,6.2,,false,,true,1267,2170,Charleston,Top rate 6.2% (scheduled reductions); nonresident return required.
+SD,South Dakota,none,0,0,,false,,true,1267,1351,Deadwood / Spearfish,No state personal income tax; NLC compact state.
+TN,Tennessee,none,0,0,,false,,true,1267,2212,Nashville,No state personal income tax; NLC compact state.
+TX,Texas,none,0,0,,false,,true,1267,1904,Arlington / Fort Worth / Grapevine,No state personal income tax; largest NLC compact travel nurse hub.
+UT,Utah,flat,4.55,4.55,,false,,true,1267,4137,Park City,Flat 4.55%; nonresident return required for Utah assignments.
+VT,Vermont,graduated,6.6,8.75,,false,,true,1267,1890,Stowe,Graduated up to 8.75% (6.6% near $80k); nonresident return required.
+VA,Virginia,graduated,5.75,5.75,DC;KY;MD;PA;WV,false,Form VA-4,true,1267,1687,Richmond,"Top rate 5.75% over $17k; reciprocity with DC, KY, MD, PA, and WV."
+WA,Washington,none,0,0,,false,,true,1267,1960,Seattle,No state personal income tax on W-2 wages (state capital gains tax applies only to investments).
+WV,West Virginia,graduated,4.82,4.82,KY;MD;OH;PA;VA,false,Form WV/IT-104,true,1267,1372,Charles Town,"Top rate 4.82%; reciprocity with KY, MD, OH, PA, and VA."
+WI,Wisconsin,graduated,5.3,7.65,IL;IN;KY;MI,false,Form W-220,true,1267,1568,Milwaukee,"Graduated up to 7.65% (5.3% near $80k); reciprocity with IL, IN, KY, and MI."
+WY,Wyoming,none,0,0,,false,,true,1267,2149,Jackson / Pinedale,No state personal income tax; NLC compact state.
