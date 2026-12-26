@@ -40,3 +40,10 @@ Live December 26, 2026 open dataset published under **CC BY 4.0** by [NursingJob
 - [travel-nurse-pay-by-specialty-dec2026.csv](./travel-nurse-pay-by-specialty-dec2026.csv)
 - [new-grad-rn-residencies-by-state-dec2026.csv](./new-grad-rn-residencies-by-state-dec2026.csv)
 - [january-2027-nurse-switcher-benchmarks.json](./january-2027-nurse-switcher-benchmarks.json)
+
+## Mirrors, Audio Briefings & Free Study Decks
+
+- **Internet Archive Mirror (PDF + CSV + JSON)**: [archive.org/details/nursingjobsnow-2027-january-travel-pay-and-new-grad-residencies-en-es](https://archive.org/details/nursingjobsnow-2027-january-travel-pay-and-new-grad-residencies-en-es)
+- **Editorial Playbooks**: [January 2027 Nurse Switch Playbook (English)](https://medium.com/@hello_81366/january-2027-nurse-switch-playbook-live-travel-pay-by-state-1-454-new-grad-residencies-and-shift-71affce46198) | [Salarios de Enfermeras en EE.UU. 2027 (Espanol)](https://medium.com/@hello_81366/salarios-de-enfermeras-en-ee-uu-709f61509be4)
+- **Weekly Audio Briefings**: [NursingJobs.Now Weekly (EN)](https://openpodcastdirectory.com/podcast/37885f3c-554f-4539-8fcd-bb44f59fc333) | [NursingJobs.Now Semanal (ES)](https://openpodcastdirectory.com/podcast/25cdf41d-ac39-40c0-9aee-ecf28f344541)
+- **Free Nursing Flashcards (StudyStack)**: [NCLEX-PN 2027 Scope](https://www.studystack.com/flashcard-4772159) | [Enfermeria Shift ES](https://www.studystack.com/flashcard-4772160) | [Travel RN ICU 2027](https://www.studystack.com/flashcard-4772161) | [New Grad RN 2027](https://www.studystack.com/flashcard-4772162)
