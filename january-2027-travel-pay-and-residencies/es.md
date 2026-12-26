@@ -1,0 +1,19 @@
+---
+title: Salarios de Enfermeras en EE. UU. Enero 2027 (Travel RN, Hospitales, LPN y Residencias)
+---
+
+# Salarios de Enfermeras en EE. UU. Enero 2027: Travel RN, Hospitales, LPN y Residencias
+
+Datos abiertos en vivo medidos el 26 de diciembre de 2026 bajo licencia **CC BY 4.0** por [NursingJobs.Now en Espanol](https://nursingjobs.now/es?utm_source=github-pages&utm_medium=open-data&utm_campaign=jan2027-es-switchers).
+
+- **Travel RN (enfermeria viajera)**: mediana nacional **$2,174/semana** en **37,576 contratos activos** (23 agencias): California **$2,495/sem**, Nueva York **$2,345/sem**, Illinois **$2,325/sem**, Arizona **$2,177/sem**, Florida **$1,902/sem**, Texas **$1,871/sem**.
+- **Hospitales fijos (RN y LPN/LVN)**: mediana publicada **$45/hora** (rango tipico **$40 a $80/hr**) en **246,543 vacantes** de 1,258 empleadores.
+- **Auxiliares CNA/PCT**: mediana **$20/hora** (rango **$20 a $30/hr**) en **32,236 vacantes**.
+- **Residencias RN recien graduadas Q1 2027**: **1,454 residencias** y **521 puestos para estudiantes** en 334 sistemas hospitalarios.
+
+## Calculadoras y Guias Gratuitas en Espanol
+
+- [Salarios de Hospitales y Diferenciales de Turno 2027](https://nursingjobs.now/es/salarios-hospitales-enfermeria?utm_source=github-pages&utm_medium=open-data&utm_campaign=jan2027-es-switchers)
+- [Puente de CNA / LPN a RN (+$26.58/hr BLS)](https://nursingjobs.now/es/de-cna-a-rn?utm_source=github-pages&utm_medium=open-data&utm_campaign=jan2027-es-switchers)
+- [Transferir Licencia de Enfermeria y Estados Compactos eNLC](https://nursingjobs.now/es/transferir-licencia-de-enfermeria?utm_source=github-pages&utm_medium=open-data&utm_campaign=jan2027-es-switchers)
+- [English Edition](./)
