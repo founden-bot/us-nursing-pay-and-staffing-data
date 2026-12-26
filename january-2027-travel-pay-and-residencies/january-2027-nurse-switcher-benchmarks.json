@@ -1,0 +1,1582 @@
+{
+  "title": "January 2027 US Travel Nurse Pay, Staff RN/LPN Wages & New-Grad RN Residency Benchmarks (EN & ES)",
+  "measured_at": "2026-12-26T08:04:54.264Z",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "source": "https://nursingjobs.now",
+  "travel_nurses": {
+    "jobs": 37576,
+    "withPay": 32883,
+    "rates": 32883,
+    "employers": 23,
+    "p25": 1940,
+    "median": 2174,
+    "p75": 2438,
+    "market": true
+  },
+  "new_grad_counts": {
+    "new_graduates": 1454,
+    "students": 521,
+    "employers": 334
+  },
+  "staff_pay_by_work_type": [
+    {
+      "slug": "nurses",
+      "label": "Registered Nurses & LPNs / LVNs",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 45,
+      "typical_low": 40,
+      "typical_high": 80,
+      "rate_samples": 32496,
+      "platforms": 1258,
+      "open_total": 246543,
+      "unpriced": 199000
+    },
+    {
+      "slug": "nurse-practitioners",
+      "label": "Nurse Practitioners, CRNAs & APRNs",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 75,
+      "typical_low": 65,
+      "typical_high": 150,
+      "rate_samples": 2998,
+      "platforms": 316,
+      "open_total": 18507,
+      "unpriced": 14445
+    },
+    {
+      "slug": "nursing-assistants",
+      "label": "CNAs, Patient Care Techs & Nurse Externs",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 20,
+      "typical_low": 20,
+      "typical_high": 30,
+      "rate_samples": 9095,
+      "platforms": 860,
+      "open_total": 32236,
+      "unpriced": 16682
+    },
+    {
+      "slug": "ai-training",
+      "label": "Clinical AI Training for Nurses",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 90,
+      "typical_low": 70,
+      "typical_high": 160,
+      "rate_samples": 122,
+      "platforms": 9,
+      "open_total": 298,
+      "unpriced": 38
+    }
+  ],
+  "travel_states": [
+    {
+      "code": "AK",
+      "jobs": 272,
+      "withPay": 232,
+      "rates": 232,
+      "employers": 20,
+      "p25": 2387,
+      "median": 2595.5,
+      "p75": 2902.75,
+      "market": true
+    },
+    {
+      "code": "MA",
+      "jobs": 1133,
+      "withPay": 1111,
+      "rates": 1111,
+      "employers": 19,
+      "p25": 2300,
+      "median": 2535,
+      "p75": 2784,
+      "market": true
+    },
+    {
+      "code": "CA",
+      "jobs": 3136,
+      "withPay": 2819,
+      "rates": 2819,
+      "employers": 21,
+      "p25": 2267,
+      "median": 2495,
+      "p75": 2795,
+      "market": true
+    },
+    {
+      "code": "VT",
+      "jobs": 261,
+      "withPay": 252,
+      "rates": 252,
+      "employers": 19,
+      "p25": 2270.75,
+      "median": 2489.5,
+      "p75": 2827.75,
+      "market": true
+    },
+    {
+      "code": "RI",
+      "jobs": 65,
+      "withPay": 63,
+      "rates": 63,
+      "employers": 13,
+      "p25": 2278.5,
+      "median": 2470,
+      "p75": 2657.5,
+      "market": true
+    },
+    {
+      "code": "OR",
+      "jobs": 480,
+      "withPay": 449,
+      "rates": 449,
+      "employers": 18,
+      "p25": 2205,
+      "median": 2425,
+      "p75": 2629,
+      "market": true
+    },
+    {
+      "code": "CT",
+      "jobs": 467,
+      "withPay": 429,
+      "rates": 429,
+      "employers": 17,
+      "p25": 2225,
+      "median": 2413,
+      "p75": 2774,
+      "market": true
+    },
+    {
+      "code": "DE",
+      "jobs": 50,
+      "withPay": 42,
+      "rates": 42,
+      "employers": 11,
+      "p25": 2071.5,
+      "median": 2375,
+      "p75": 2829.75,
+      "market": true
+    },
+    {
+      "code": "NV",
+      "jobs": 157,
+      "withPay": 143,
+      "rates": 143,
+      "employers": 17,
+      "p25": 2205.5,
+      "median": 2367,
+      "p75": 2640,
+      "market": true
+    },
+    {
+      "code": "MT",
+      "jobs": 317,
+      "withPay": 279,
+      "rates": 279,
+      "employers": 20,
+      "p25": 2127,
+      "median": 2365,
+      "p75": 2526,
+      "market": true
+    },
+    {
+      "code": "MN",
+      "jobs": 390,
+      "withPay": 369,
+      "rates": 369,
+      "employers": 15,
+      "p25": 2140,
+      "median": 2364,
+      "p75": 2680,
+      "market": true
+    },
+    {
+      "code": "NH",
+      "jobs": 548,
+      "withPay": 527,
+      "rates": 527,
+      "employers": 19,
+      "p25": 2133,
+      "median": 2363,
+      "p75": 2638,
+      "market": true
+    },
+    {
+      "code": "SD",
+      "jobs": 227,
+      "withPay": 211,
+      "rates": 211,
+      "employers": 15,
+      "p25": 1969.5,
+      "median": 2353,
+      "p75": 2598.5,
+      "market": true
+    },
+    {
+      "code": "NY",
+      "jobs": 1621,
+      "withPay": 1230,
+      "rates": 1230,
+      "employers": 21,
+      "p25": 2166.25,
+      "median": 2345,
+      "p75": 2599.75,
+      "market": true
+    },
+    {
+      "code": "ME",
+      "jobs": 400,
+      "withPay": 388,
+      "rates": 388,
+      "employers": 17,
+      "p25": 2199.5,
+      "median": 2344,
+      "p75": 2621,
+      "market": true
+    },
+    {
+      "code": "IL",
+      "jobs": 1334,
+      "withPay": 1193,
+      "rates": 1193,
+      "employers": 19,
+      "p25": 2134,
+      "median": 2325,
+      "p75": 2524,
+      "market": true
+    },
+    {
+      "code": "DC",
+      "jobs": 175,
+      "withPay": 152,
+      "rates": 152,
+      "employers": 11,
+      "p25": 2041.5,
+      "median": 2293.5,
+      "p75": 2533,
+      "market": true
+    },
+    {
+      "code": "ND",
+      "jobs": 265,
+      "withPay": 233,
+      "rates": 233,
+      "employers": 17,
+      "p25": 2026,
+      "median": 2292,
+      "p75": 2585,
+      "market": true
+    },
+    {
+      "code": "NJ",
+      "jobs": 754,
+      "withPay": 625,
+      "rates": 625,
+      "employers": 19,
+      "p25": 2121,
+      "median": 2291,
+      "p75": 2482,
+      "market": true
+    },
+    {
+      "code": "WA",
+      "jobs": 1119,
+      "withPay": 1044,
+      "rates": 1044,
+      "employers": 20,
+      "p25": 2114.75,
+      "median": 2285.5,
+      "p75": 2486,
+      "market": true
+    },
+    {
+      "code": "WI",
+      "jobs": 1101,
+      "withPay": 934,
+      "rates": 934,
+      "employers": 19,
+      "p25": 2137.5,
+      "median": 2284,
+      "p75": 2493,
+      "market": true
+    },
+    {
+      "code": "WV",
+      "jobs": 468,
+      "withPay": 448,
+      "rates": 448,
+      "employers": 17,
+      "p25": 2128,
+      "median": 2276,
+      "p75": 2479,
+      "market": true
+    },
+    {
+      "code": "NE",
+      "jobs": 296,
+      "withPay": 283,
+      "rates": 283,
+      "employers": 19,
+      "p25": 2119.5,
+      "median": 2274,
+      "p75": 2481,
+      "market": true
+    },
+    {
+      "code": "HI",
+      "jobs": 186,
+      "withPay": 183,
+      "rates": 183,
+      "employers": 15,
+      "p25": 1866.5,
+      "median": 2231,
+      "p75": 2556.5,
+      "market": true
+    },
+    {
+      "code": "CO",
+      "jobs": 946,
+      "withPay": 883,
+      "rates": 883,
+      "employers": 21,
+      "p25": 1984.5,
+      "median": 2228,
+      "p75": 2500,
+      "market": true
+    },
+    {
+      "code": "ID",
+      "jobs": 199,
+      "withPay": 179,
+      "rates": 179,
+      "employers": 18,
+      "p25": 2082,
+      "median": 2227,
+      "p75": 2503,
+      "market": true
+    },
+    {
+      "code": "MD",
+      "jobs": 538,
+      "withPay": 511,
+      "rates": 511,
+      "employers": 18,
+      "p25": 2059,
+      "median": 2222,
+      "p75": 2465.5,
+      "market": true
+    },
+    {
+      "code": "IA",
+      "jobs": 797,
+      "withPay": 722,
+      "rates": 722,
+      "employers": 20,
+      "p25": 2080,
+      "median": 2204,
+      "p75": 2419.75,
+      "market": true
+    },
+    {
+      "code": "MI",
+      "jobs": 689,
+      "withPay": 615,
+      "rates": 615,
+      "employers": 19,
+      "p25": 2011,
+      "median": 2192,
+      "p75": 2432,
+      "market": true
+    },
+    {
+      "code": "AZ",
+      "jobs": 1237,
+      "withPay": 1107,
+      "rates": 1107,
+      "employers": 20,
+      "p25": 2050,
+      "median": 2177,
+      "p75": 2362,
+      "market": true
+    },
+    {
+      "code": "PA",
+      "jobs": 942,
+      "withPay": 779,
+      "rates": 779,
+      "employers": 20,
+      "p25": 2000.5,
+      "median": 2171,
+      "p75": 2398.5,
+      "market": true
+    },
+    {
+      "code": "WY",
+      "jobs": 121,
+      "withPay": 115,
+      "rates": 115,
+      "employers": 16,
+      "p25": 2033,
+      "median": 2171,
+      "p75": 2426,
+      "market": true
+    },
+    {
+      "code": "NM",
+      "jobs": 489,
+      "withPay": 456,
+      "rates": 456,
+      "employers": 20,
+      "p25": 1989.25,
+      "median": 2156.5,
+      "p75": 2419.25,
+      "market": true
+    },
+    {
+      "code": "OK",
+      "jobs": 663,
+      "withPay": 549,
+      "rates": 549,
+      "employers": 19,
+      "p25": 1887,
+      "median": 2142,
+      "p75": 2388,
+      "market": true
+    },
+    {
+      "code": "IN",
+      "jobs": 835,
+      "withPay": 745,
+      "rates": 745,
+      "employers": 19,
+      "p25": 1969,
+      "median": 2134,
+      "p75": 2370,
+      "market": true
+    },
+    {
+      "code": "OH",
+      "jobs": 1307,
+      "withPay": 1164,
+      "rates": 1164,
+      "employers": 21,
+      "p25": 1965.75,
+      "median": 2127.5,
+      "p75": 2366.75,
+      "market": true
+    },
+    {
+      "code": "MO",
+      "jobs": 995,
+      "withPay": 897,
+      "rates": 897,
+      "employers": 19,
+      "p25": 1940,
+      "median": 2127,
+      "p75": 2396,
+      "market": true
+    },
+    {
+      "code": "KS",
+      "jobs": 578,
+      "withPay": 441,
+      "rates": 441,
+      "employers": 20,
+      "p25": 1958,
+      "median": 2113,
+      "p75": 2358,
+      "market": true
+    },
+    {
+      "code": "VA",
+      "jobs": 1461,
+      "withPay": 1298,
+      "rates": 1298,
+      "employers": 21,
+      "p25": 1960,
+      "median": 2098,
+      "p75": 2310,
+      "market": true
+    },
+    {
+      "code": "KY",
+      "jobs": 771,
+      "withPay": 664,
+      "rates": 664,
+      "employers": 19,
+      "p25": 1905.75,
+      "median": 2096,
+      "p75": 2331,
+      "market": true
+    },
+    {
+      "code": "NC",
+      "jobs": 2021,
+      "withPay": 1624,
+      "rates": 1624,
+      "employers": 22,
+      "p25": 1890,
+      "median": 2002,
+      "p75": 2172.25,
+      "market": true
+    },
+    {
+      "code": "TN",
+      "jobs": 1189,
+      "withPay": 1060,
+      "rates": 1060,
+      "employers": 19,
+      "p25": 1801,
+      "median": 1982.5,
+      "p75": 2232.25,
+      "market": true
+    },
+    {
+      "code": "GA",
+      "jobs": 1543,
+      "withPay": 1151,
+      "rates": 1151,
+      "employers": 22,
+      "p25": 1793,
+      "median": 1968,
+      "p75": 2178.5,
+      "market": true
+    },
+    {
+      "code": "LA",
+      "jobs": 380,
+      "withPay": 259,
+      "rates": 259,
+      "employers": 18,
+      "p25": 1800,
+      "median": 1953,
+      "p75": 2167.5,
+      "market": true
+    },
+    {
+      "code": "AR",
+      "jobs": 221,
+      "withPay": 199,
+      "rates": 199,
+      "employers": 18,
+      "p25": 1779.5,
+      "median": 1945,
+      "p75": 2169,
+      "market": true
+    },
+    {
+      "code": "SC",
+      "jobs": 743,
+      "withPay": 630,
+      "rates": 630,
+      "employers": 22,
+      "p25": 1809,
+      "median": 1926,
+      "p75": 2159.5,
+      "market": true
+    },
+    {
+      "code": "UT",
+      "jobs": 125,
+      "withPay": 114,
+      "rates": 114,
+      "employers": 18,
+      "p25": 1737.25,
+      "median": 1915,
+      "p75": 2211.5,
+      "market": true
+    },
+    {
+      "code": "FL",
+      "jobs": 1823,
+      "withPay": 1597,
+      "rates": 1597,
+      "employers": 21,
+      "p25": 1713,
+      "median": 1902,
+      "p75": 2148,
+      "market": true
+    },
+    {
+      "code": "AL",
+      "jobs": 329,
+      "withPay": 255,
+      "rates": 255,
+      "employers": 19,
+      "p25": 1785.5,
+      "median": 1892,
+      "p75": 2046,
+      "market": true
+    },
+    {
+      "code": "TX",
+      "jobs": 3128,
+      "withPay": 2769,
+      "rates": 2769,
+      "employers": 22,
+      "p25": 1694,
+      "median": 1871,
+      "p75": 2140,
+      "market": true
+    },
+    {
+      "code": "MS",
+      "jobs": 238,
+      "withPay": 191,
+      "rates": 191,
+      "employers": 16,
+      "p25": 1707,
+      "median": 1822,
+      "p75": 1897,
+      "market": true
+    }
+  ],
+  "travel_specialties": [
+    {
+      "slug": "crna",
+      "name": "Certified registered nurse anesthetist",
+      "kind": "nurse-practitioners",
+      "jobs": 71,
+      "withPay": 42,
+      "rates": 42,
+      "employers": 1,
+      "p25": 5565,
+      "median": 6530,
+      "p75": 7060,
+      "market": false
+    },
+    {
+      "slug": "neonatal-nurse-practitioner",
+      "name": "Neonatal nurse practitioner",
+      "kind": "nurse-practitioners",
+      "jobs": 8,
+      "withPay": 8,
+      "rates": 8,
+      "employers": 2,
+      "p25": 4064,
+      "median": 4150.5,
+      "p75": 4223,
+      "market": false
+    },
+    {
+      "slug": "nurse-practitioner",
+      "name": "Nurse practitioner",
+      "kind": "nurse-practitioners",
+      "jobs": 53,
+      "withPay": 27,
+      "rates": 27,
+      "employers": 3,
+      "p25": 2776,
+      "median": 3550,
+      "p75": 3950,
+      "market": true
+    },
+    {
+      "slug": "nurse-educator",
+      "name": "Nurse educator",
+      "kind": "nurses",
+      "jobs": 5,
+      "withPay": 5,
+      "rates": 5,
+      "employers": 2,
+      "p25": 3287,
+      "median": 3360,
+      "p75": 3422,
+      "market": false
+    },
+    {
+      "slug": "nurse-manager",
+      "name": "Nurse manager",
+      "kind": "nurses",
+      "jobs": 58,
+      "withPay": 54,
+      "rates": 54,
+      "employers": 13,
+      "p25": 2513,
+      "median": 2966.5,
+      "p75": 3298.75,
+      "market": true
+    },
+    {
+      "slug": "cath-lab-nurse",
+      "name": "Cath lab nurse",
+      "kind": "nurses",
+      "jobs": 1542,
+      "withPay": 1383,
+      "rates": 1383,
+      "employers": 21,
+      "p25": 2377.5,
+      "median": 2540,
+      "p75": 2809.5,
+      "market": true
+    },
+    {
+      "slug": "nurse-supervisor",
+      "name": "Nurse supervisor",
+      "kind": "nurses",
+      "jobs": 92,
+      "withPay": 78,
+      "rates": 78,
+      "employers": 12,
+      "p25": 2219.75,
+      "median": 2538.5,
+      "p75": 2704.75,
+      "market": true
+    },
+    {
+      "slug": "infusion-nurse",
+      "name": "Infusion nurse",
+      "kind": "nurses",
+      "jobs": 150,
+      "withPay": 136,
+      "rates": 136,
+      "employers": 16,
+      "p25": 2213,
+      "median": 2446,
+      "p75": 2626,
+      "market": true
+    },
+    {
+      "slug": "or-nurse",
+      "name": "Operating room nurse",
+      "kind": "nurses",
+      "jobs": 3228,
+      "withPay": 2828,
+      "rates": 2828,
+      "employers": 21,
+      "p25": 2160,
+      "median": 2398,
+      "p75": 2667,
+      "market": true
+    },
+    {
+      "slug": "wound-care-nurse",
+      "name": "Wound care nurse",
+      "kind": "nurses",
+      "jobs": 102,
+      "withPay": 94,
+      "rates": 94,
+      "employers": 16,
+      "p25": 2187,
+      "median": 2392,
+      "p75": 2578.75,
+      "market": true
+    },
+    {
+      "slug": "labor-and-delivery-nurse",
+      "name": "Labor and delivery nurse",
+      "kind": "nurses",
+      "jobs": 1861,
+      "withPay": 1738,
+      "rates": 1738,
+      "employers": 20,
+      "p25": 2073.25,
+      "median": 2380,
+      "p75": 2759,
+      "market": true
+    },
+    {
+      "slug": "rn-case-manager",
+      "name": "RN case manager",
+      "kind": "nurses",
+      "jobs": 670,
+      "withPay": 639,
+      "rates": 639,
+      "employers": 19,
+      "p25": 2091,
+      "median": 2364,
+      "p75": 2647.5,
+      "market": true
+    },
+    {
+      "slug": "endoscopy-nurse",
+      "name": "Endoscopy nurse",
+      "kind": "nurses",
+      "jobs": 291,
+      "withPay": 273,
+      "rates": 273,
+      "employers": 17,
+      "p25": 2031,
+      "median": 2288,
+      "p75": 2576,
+      "market": true
+    },
+    {
+      "slug": "nicu-nurse",
+      "name": "NICU nurse",
+      "kind": "nurses",
+      "jobs": 539,
+      "withPay": 467,
+      "rates": 467,
+      "employers": 20,
+      "p25": 2014.5,
+      "median": 2271,
+      "p75": 2521,
+      "market": true
+    },
+    {
+      "slug": "home-health-nurse",
+      "name": "Home health nurse",
+      "kind": "nurses",
+      "jobs": 610,
+      "withPay": 406,
+      "rates": 406,
+      "employers": 17,
+      "p25": 2067.25,
+      "median": 2264.5,
+      "p75": 2518.75,
+      "market": true
+    },
+    {
+      "slug": "pediatric-nurse",
+      "name": "Pediatric nurse",
+      "kind": "nurses",
+      "jobs": 358,
+      "withPay": 294,
+      "rates": 294,
+      "employers": 18,
+      "p25": 2011.25,
+      "median": 2264.5,
+      "p75": 2480.5,
+      "market": true
+    },
+    {
+      "slug": "icu-nurse",
+      "name": "ICU nurse",
+      "kind": "nurses",
+      "jobs": 5391,
+      "withPay": 4757,
+      "rates": 4757,
+      "employers": 21,
+      "p25": 1975,
+      "median": 2203,
+      "p75": 2477,
+      "market": true
+    },
+    {
+      "slug": "pacu-nurse",
+      "name": "PACU nurse",
+      "kind": "nurses",
+      "jobs": 857,
+      "withPay": 779,
+      "rates": 779,
+      "employers": 21,
+      "p25": 1910.5,
+      "median": 2171,
+      "p75": 2420,
+      "market": true
+    },
+    {
+      "slug": "oncology-nurse",
+      "name": "Oncology nurse",
+      "kind": "nurses",
+      "jobs": 649,
+      "withPay": 555,
+      "rates": 555,
+      "employers": 19,
+      "p25": 1945,
+      "median": 2166,
+      "p75": 2412,
+      "market": true
+    },
+    {
+      "slug": "er-nurse",
+      "name": "Emergency room nurse",
+      "kind": "nurses",
+      "jobs": 5479,
+      "withPay": 4866,
+      "rates": 4866,
+      "employers": 21,
+      "p25": 1951,
+      "median": 2160,
+      "p75": 2366.75,
+      "market": true
+    },
+    {
+      "slug": "ambulatory-care-nurse",
+      "name": "Clinic nurse",
+      "kind": "nurses",
+      "jobs": 219,
+      "withPay": 211,
+      "rates": 211,
+      "employers": 16,
+      "p25": 1847.5,
+      "median": 2142,
+      "p75": 2348.5,
+      "market": true
+    },
+    {
+      "slug": "telemetry-nurse",
+      "name": "Telemetry nurse",
+      "kind": "nurses",
+      "jobs": 5942,
+      "withPay": 5150,
+      "rates": 5150,
+      "employers": 21,
+      "p25": 1917,
+      "median": 2120.5,
+      "p75": 2307,
+      "market": true
+    },
+    {
+      "slug": "charge-nurse",
+      "name": "Charge nurse",
+      "kind": "nurses",
+      "jobs": 18,
+      "withPay": 18,
+      "rates": 18,
+      "employers": 5,
+      "p25": 1961.5,
+      "median": 2104,
+      "p75": 2581.5,
+      "market": true
+    },
+    {
+      "slug": "hospice-nurse",
+      "name": "Hospice nurse",
+      "kind": "nurses",
+      "jobs": 98,
+      "withPay": 90,
+      "rates": 90,
+      "employers": 14,
+      "p25": 1973,
+      "median": 2088,
+      "p75": 2409,
+      "market": true
+    },
+    {
+      "slug": "registered-nurse",
+      "name": "Registered nurse",
+      "kind": "nurses",
+      "jobs": 2989,
+      "withPay": 2528,
+      "rates": 2528,
+      "employers": 21,
+      "p25": 1876,
+      "median": 2075,
+      "p75": 2304,
+      "market": true
+    },
+    {
+      "slug": "med-surg-nurse",
+      "name": "Med-surg nurse",
+      "kind": "nurses",
+      "jobs": 4670,
+      "withPay": 4046,
+      "rates": 4046,
+      "employers": 20,
+      "p25": 1859,
+      "median": 2058.5,
+      "p75": 2273,
+      "market": true
+    },
+    {
+      "slug": "dialysis-nurse",
+      "name": "Dialysis nurse",
+      "kind": "nurses",
+      "jobs": 133,
+      "withPay": 123,
+      "rates": 123,
+      "employers": 19,
+      "p25": 1861,
+      "median": 2053,
+      "p75": 2140,
+      "market": true
+    },
+    {
+      "slug": "psychiatric-nurse",
+      "name": "Psychiatric nurse",
+      "kind": "nurses",
+      "jobs": 510,
+      "withPay": 451,
+      "rates": 451,
+      "employers": 20,
+      "p25": 1790,
+      "median": 1990,
+      "p75": 2153,
+      "market": true
+    },
+    {
+      "slug": "mother-baby-nurse",
+      "name": "Mother-baby nurse",
+      "kind": "nurses",
+      "jobs": 254,
+      "withPay": 234,
+      "rates": 234,
+      "employers": 18,
+      "p25": 1617,
+      "median": 1976,
+      "p75": 2318.75,
+      "market": true
+    },
+    {
+      "slug": "licensed-practical-nurse",
+      "name": "Licensed practical nurse",
+      "kind": "nurses",
+      "jobs": 786,
+      "withPay": 633,
+      "rates": 633,
+      "employers": 20,
+      "p25": 1271,
+      "median": 1435,
+      "p75": 1580,
+      "market": true
+    },
+    {
+      "slug": "medication-aide",
+      "name": "Medication aide",
+      "kind": "nursing-assistants",
+      "jobs": 10,
+      "withPay": 8,
+      "rates": 8,
+      "employers": 4,
+      "p25": 1073,
+      "median": 1146,
+      "p75": 1308.5,
+      "market": true
+    },
+    {
+      "slug": "dialysis-technician",
+      "name": "Dialysis technician",
+      "kind": "nursing-assistants",
+      "jobs": 6,
+      "withPay": 6,
+      "rates": 6,
+      "employers": 6,
+      "p25": 1005,
+      "median": 1066.5,
+      "p75": 1122.75,
+      "market": true
+    },
+    {
+      "slug": "certified-nursing-assistant",
+      "name": "Certified nursing assistant",
+      "kind": "nursing-assistants",
+      "jobs": 380,
+      "withPay": 297,
+      "rates": 297,
+      "employers": 11,
+      "p25": 893,
+      "median": 1013,
+      "p75": 1159,
+      "market": true
+    },
+    {
+      "slug": "patient-care-technician",
+      "name": "Patient care technician",
+      "kind": "nursing-assistants",
+      "jobs": 17,
+      "withPay": 16,
+      "rates": 16,
+      "employers": 4,
+      "p25": 895.75,
+      "median": 972.5,
+      "p75": 1008,
+      "market": true
+    }
+  ],
+  "new_grad_residencies_by_state": [
+    {
+      "state": "PA",
+      "open_residencies": 181,
+      "hospital_systems": 18,
+      "sample_employers": [
+        "Geisinger",
+        "Allegheny Health Network",
+        "LifePoint Health",
+        "Main Line Health"
+      ]
+    },
+    {
+      "state": "OH",
+      "open_residencies": 148,
+      "hospital_systems": 15,
+      "sample_employers": [
+        "Cleveland Clinic",
+        "Trinity Health",
+        "University Hospitals",
+        "OhioHealth"
+      ]
+    },
+    {
+      "state": "MO",
+      "open_residencies": 136,
+      "hospital_systems": 20,
+      "sample_employers": [
+        "Mercy",
+        "Saint Luke's Health System",
+        "SSM Health",
+        "The University of Kansas Health System"
+      ]
+    },
+    {
+      "state": "FL",
+      "open_residencies": 88,
+      "hospital_systems": 16,
+      "sample_employers": [
+        "UnitedHealth Group",
+        "AdventHealth",
+        "Memorial Healthcare System (South Florida)",
+        "Baptist Health South Florida"
+      ]
+    },
+    {
+      "state": "GA",
+      "open_residencies": 60,
+      "hospital_systems": 16,
+      "sample_employers": [
+        "Wellstar Health System",
+        "Upson Regional Medical Center",
+        "Emory Healthcare",
+        "Piedmont Healthcare"
+      ]
+    },
+    {
+      "state": "MI",
+      "open_residencies": 59,
+      "hospital_systems": 17,
+      "sample_employers": [
+        "Maxim Healthcare Services",
+        "Munson Healthcare",
+        "Hurley Medical Center",
+        "Mary Free Bed Rehabilitation Hospital"
+      ]
+    },
+    {
+      "state": "NY",
+      "open_residencies": 58,
+      "hospital_systems": 24,
+      "sample_employers": [
+        "Catholic Health (Buffalo)",
+        "Saratoga Hospital",
+        "Rochester Regional Health",
+        "University of Rochester Medical Center"
+      ]
+    },
+    {
+      "state": "NC",
+      "open_residencies": 56,
+      "hospital_systems": 19,
+      "sample_employers": [
+        "Duke Health",
+        "FirstHealth of the Carolinas",
+        "ECU Health",
+        "CarolinaEast Health System"
+      ]
+    },
+    {
+      "state": "VA",
+      "open_residencies": 52,
+      "hospital_systems": 11,
+      "sample_employers": [
+        "Mary Washington Healthcare",
+        "UVA Health",
+        "VCU Health",
+        "Inova"
+      ]
+    },
+    {
+      "state": "SC",
+      "open_residencies": 47,
+      "hospital_systems": 9,
+      "sample_employers": [
+        "MUSC Health",
+        "Roper St. Francis Healthcare",
+        "Spartanburg Regional Healthcare System",
+        "McLeod Health"
+      ]
+    },
+    {
+      "state": "WI",
+      "open_residencies": 41,
+      "hospital_systems": 9,
+      "sample_employers": [
+        "ThedaCare",
+        "Aspirus Health",
+        "UW Health",
+        "Rogers Behavioral Health"
+      ]
+    },
+    {
+      "state": "MA",
+      "open_residencies": 41,
+      "hospital_systems": 17,
+      "sample_employers": [
+        "Beth Israel Lahey Health",
+        "UMass Memorial Health",
+        "Tufts Medicine",
+        "Boston Children's Hospital"
+      ]
+    },
+    {
+      "state": "TX",
+      "open_residencies": 37,
+      "hospital_systems": 12,
+      "sample_employers": [
+        "CHRISTUS Health",
+        "Graham Hospital District",
+        "UMC Health System",
+        "Encompass Health"
+      ]
+    },
+    {
+      "state": "CT",
+      "open_residencies": 32,
+      "hospital_systems": 3,
+      "sample_employers": [
+        "Hartford HealthCare",
+        "Connecticut Children's",
+        "Trinity Health"
+      ]
+    },
+    {
+      "state": "NJ",
+      "open_residencies": 31,
+      "hospital_systems": 11,
+      "sample_employers": [
+        "Star Pediatrics by Abound Health",
+        "Encompass Health",
+        "Atlantic Health",
+        "Valley Health System (New Jersey)"
+      ]
+    },
+    {
+      "state": "MD",
+      "open_residencies": 30,
+      "hospital_systems": 8,
+      "sample_employers": [
+        "University of Maryland Medical System",
+        "Johns Hopkins Medicine",
+        "GBMC HealthCare",
+        "Encompass Health"
+      ]
+    },
+    {
+      "state": "IL",
+      "open_residencies": 27,
+      "hospital_systems": 14,
+      "sample_employers": [
+        "Endeavor Health",
+        "Ascension",
+        "SSM Health",
+        "Memorial Health (Illinois)"
+      ]
+    },
+    {
+      "state": "CO",
+      "open_residencies": 27,
+      "hospital_systems": 11,
+      "sample_employers": [
+        "Banner Health",
+        "Denver Health",
+        "Montrose Regional Health",
+        "Craig Hospital"
+      ]
+    },
+    {
+      "state": "CA",
+      "open_residencies": 24,
+      "hospital_systems": 6,
+      "sample_employers": [
+        "Adventist Health",
+        "Palomar Health",
+        "Kaweah Health",
+        "United Surgical Partners International"
+      ]
+    },
+    {
+      "state": "NH",
+      "open_residencies": 21,
+      "hospital_systems": 9,
+      "sample_employers": [
+        "North Country Healthcare",
+        "SolutionHealth",
+        "Covenant Health (New England)",
+        "Valley Regional Hospital"
+      ]
+    },
+    {
+      "state": "MN",
+      "open_residencies": 20,
+      "hospital_systems": 8,
+      "sample_employers": [
+        "Essentia Health",
+        "BAYADA Home Health Care",
+        "Fairview Health Services",
+        "Allina Health"
+      ]
+    },
+    {
+      "state": "OK",
+      "open_residencies": 20,
+      "hospital_systems": 8,
+      "sample_employers": [
+        "INTEGRIS Health",
+        "Stillwater Medical",
+        "Saint Francis Health System",
+        "Mercy"
+      ]
+    },
+    {
+      "state": "IN",
+      "open_residencies": 19,
+      "hospital_systems": 10,
+      "sample_employers": [
+        "Ascension",
+        "Powers Health",
+        "Franciscan Health",
+        "CSL Plasma"
+      ]
+    },
+    {
+      "state": "KY",
+      "open_residencies": 19,
+      "hospital_systems": 8,
+      "sample_employers": [
+        "Mercy Health (Ohio and Kentucky)",
+        "Baptist Health (Kentucky)",
+        "St. Elizabeth Healthcare",
+        "Owensboro Health"
+      ]
+    },
+    {
+      "state": "WV",
+      "open_residencies": 17,
+      "hospital_systems": 2,
+      "sample_employers": [
+        "WVU Medicine",
+        "Marshall Health Network"
+      ]
+    },
+    {
+      "state": "TN",
+      "open_residencies": 16,
+      "hospital_systems": 8,
+      "sample_employers": [
+        "Encompass Health",
+        "East Tennessee Children's Hospital",
+        "Methodist Le Bonheur Healthcare",
+        "Vanderbilt University Medical Center"
+      ]
+    },
+    {
+      "state": "SD",
+      "open_residencies": 15,
+      "hospital_systems": 2,
+      "sample_employers": [
+        "Avera Health",
+        "Sanford Health"
+      ]
+    },
+    {
+      "state": "LA",
+      "open_residencies": 13,
+      "hospital_systems": 8,
+      "sample_employers": [
+        "LCMC Health",
+        "Lake Charles Memorial Health System",
+        "St. Tammany Health System",
+        "Thibodaux Regional Health System"
+      ]
+    },
+    {
+      "state": "KS",
+      "open_residencies": 12,
+      "hospital_systems": 8,
+      "sample_employers": [
+        "Pediatric Home Service",
+        "Stormont Vail Health",
+        "LMH Health",
+        "HaysMed"
+      ]
+    },
+    {
+      "state": "AZ",
+      "open_residencies": 12,
+      "hospital_systems": 9,
+      "sample_employers": [
+        "HonorHealth",
+        "Onvida Health",
+        "Kingman Regional Medical Center",
+        "Tucson Medical Center"
+      ]
+    },
+    {
+      "state": "VT",
+      "open_residencies": 12,
+      "hospital_systems": 12,
+      "sample_employers": [
+        "Brattleboro Memorial Hospital",
+        "Northeastern Vermont Regional Hospital",
+        "Porter Medical Center",
+        "Champlain Valley Physicians Hospital"
+      ]
+    },
+    {
+      "state": "WA",
+      "open_residencies": 10,
+      "hospital_systems": 3,
+      "sample_employers": [
+        "Providence",
+        "MultiCare Health System",
+        "CommonSpirit Health"
+      ]
+    },
+    {
+      "state": "NE",
+      "open_residencies": 10,
+      "hospital_systems": 6,
+      "sample_employers": [
+        "Children's Nebraska",
+        "Nebraska Methodist Health System",
+        "Great Plains Health",
+        "Regional West Health Services"
+      ]
+    },
+    {
+      "state": "NM",
+      "open_residencies": 10,
+      "hospital_systems": 4,
+      "sample_employers": [
+        "United Surgical Partners International",
+        "UNM Health",
+        "Ardent Health",
+        "CSL Plasma"
+      ]
+    },
+    {
+      "state": "MS",
+      "open_residencies": 9,
+      "hospital_systems": 7,
+      "sample_employers": [
+        "Memorial Health System (Gulfport)",
+        "North Mississippi Health Services",
+        "Singing River Health System",
+        "ScionHealth"
+      ]
+    },
+    {
+      "state": "ME",
+      "open_residencies": 7,
+      "hospital_systems": 2,
+      "sample_employers": [
+        "MaineGeneral Health",
+        "Northern Light Health"
+      ]
+    },
+    {
+      "state": "DE",
+      "open_residencies": 7,
+      "hospital_systems": 3,
+      "sample_employers": [
+        "ChristianaCare",
+        "Fresenius Medical Care",
+        "BAYADA Home Health Care"
+      ]
+    },
+    {
+      "state": "AL",
+      "open_residencies": 6,
+      "hospital_systems": 4,
+      "sample_employers": [
+        "Jackson Hospital and Clinic",
+        "Fresenius Medical Care",
+        "UAB Medicine",
+        "LifePoint Health"
+      ]
+    },
+    {
+      "state": "ND",
+      "open_residencies": 6,
+      "hospital_systems": 3,
+      "sample_employers": [
+        "Sanford Health",
+        "Altru Health System",
+        "Essentia Health"
+      ]
+    },
+    {
+      "state": "IA",
+      "open_residencies": 6,
+      "hospital_systems": 6,
+      "sample_employers": [
+        "University of Iowa Health Care",
+        "Nebraska Methodist Health System",
+        "ChildServe",
+        "Great River Health"
+      ]
+    },
+    {
+      "state": "OR",
+      "open_residencies": 5,
+      "hospital_systems": 4,
+      "sample_employers": [
+        "Salem Health",
+        "Kaiser Permanente",
+        "Bay Area Hospital",
+        "Adventist Health"
+      ]
+    },
+    {
+      "state": "AR",
+      "open_residencies": 5,
+      "hospital_systems": 4,
+      "sample_employers": [
+        "University of Arkansas for Medical Sciences",
+        "Arkansas Children's",
+        "Baxter Health",
+        "LifePoint Health"
+      ]
+    },
+    {
+      "state": "MT",
+      "open_residencies": 5,
+      "hospital_systems": 4,
+      "sample_employers": [
+        "Shodair",
+        "Benefis Health System",
+        "Intermountain Health",
+        "United Surgical Partners International"
+      ]
+    },
+    {
+      "state": "WY",
+      "open_residencies": 4,
+      "hospital_systems": 1,
+      "sample_employers": [
+        "Banner Health"
+      ]
+    },
+    {
+      "state": "RI",
+      "open_residencies": 4,
+      "hospital_systems": 2,
+      "sample_employers": [
+        "Vibra Healthcare",
+        "BAYADA Home Health Care"
+      ]
+    },
+    {
+      "state": "ID",
+      "open_residencies": 3,
+      "hospital_systems": 3,
+      "sample_employers": [
+        "Kootenai Health",
+        "Trinity Health",
+        "Ardent Health"
+      ]
+    },
+    {
+      "state": "DC",
+      "open_residencies": 1,
+      "hospital_systems": 1,
+      "sample_employers": [
+        "Universal Health Services"
+      ]
+    }
+  ]
+}
