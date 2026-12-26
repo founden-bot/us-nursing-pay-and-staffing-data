@@ -1,0 +1,234 @@
+{
+  "publisher": "NursingJobs.Now (O-mega Enterprise, Inc.)",
+  "published_date": "2026-12-26",
+  "license": "CC BY 4.0",
+  "counts": {
+    "employer_contracts_analyzed": 40,
+    "state_and_federal_statutes_analyzed": 29,
+    "top_fy2027_gsa_metros": 30
+  },
+  "sample_contracts": [
+    {
+      "employer": "HCA Healthcare",
+      "place": "US",
+      "year": "2020",
+      "paper": "StaRN training agreement",
+      "summary": "$10,000 over 2 years",
+      "url": "https://nursingjobs.now/nurse-contracts/hca-starn"
+    },
+    {
+      "employer": "Meritus Health",
+      "place": "MD",
+      "year": "2026",
+      "paper": "nursing scholarship agreement",
+      "summary": "$24,000 over 3 years",
+      "url": "https://nursingjobs.now/nurse-contracts/meritus-health-nursing-scholarship"
+    },
+    {
+      "employer": "Charleston Area Medical Center (CAMC)",
+      "place": "WV",
+      "year": "2021",
+      "paper": "nursing student tuition agreement",
+      "summary": "$20,000 over 3 years",
+      "url": "https://nursingjobs.now/nurse-contracts/camc-nursing-tuition-assistance"
+    },
+    {
+      "employer": "Nebraska Medicine",
+      "place": "NE",
+      "year": "2024",
+      "paper": "tuition assistance agreement",
+      "summary": "$5,000 over 1 year",
+      "url": "https://nursingjobs.now/nurse-contracts/nebraska-medicine-tuition-assistance"
+    },
+    {
+      "employer": "The Hospitals of Providence (Tenet)",
+      "place": "TX",
+      "year": "2020",
+      "paper": "graduate nurse program",
+      "summary": "$10,000 over 2 years",
+      "url": "https://nursingjobs.now/nurse-contracts/tenet-hospitals-of-providence-graduate-nurse-program"
+    },
+    {
+      "employer": "UCHealth University of Colorado Hospital",
+      "place": "CO",
+      "year": "2022",
+      "paper": "nurse residency repayment plan",
+      "summary": "$7,500 over 1 year",
+      "url": "https://nursingjobs.now/nurse-contracts/uchealth-nurse-residency"
+    },
+    {
+      "employer": "Virginia Hospital Center (VHC Health)",
+      "place": "VA",
+      "year": "2022",
+      "paper": "nursing fellowship agreement",
+      "summary": "$7,500 over 2 years",
+      "url": "https://nursingjobs.now/nurse-contracts/virginia-hospital-center-nursing-fellowship"
+    },
+    {
+      "employer": "Mary Washington Healthcare",
+      "place": "VA",
+      "year": "2020",
+      "paper": "sign-on bonus agreement",
+      "summary": "$18,900 over 2 years",
+      "url": "https://nursingjobs.now/nurse-contracts/mary-washington-healthcare-sign-on-bonus"
+    },
+    {
+      "employer": "Los Angeles County",
+      "place": "CA",
+      "year": "2018",
+      "paper": "nurse relocation agreement",
+      "summary": "$750 over 1 year",
+      "url": "https://nursingjobs.now/nurse-contracts/los-angeles-county-nurse-relocation"
+    },
+    {
+      "employer": "University of Maryland Medical System",
+      "place": "MD",
+      "year": "2021",
+      "paper": "nurse retention bonus",
+      "summary": "$12,500 over 2 years",
+      "url": "https://nursingjobs.now/nurse-contracts/university-of-maryland-medical-system-retention-bonus"
+    },
+    {
+      "employer": "Hannibal Regional Healthcare System",
+      "place": "MO",
+      "year": "2022",
+      "paper": "nursing tuition loan",
+      "summary": "$25,000 over 5 years",
+      "url": "https://nursingjobs.now/nurse-contracts/hannibal-regional-nursing-tuition-loan"
+    },
+    {
+      "employer": "North Carolina state agencies",
+      "place": "NC",
+      "year": "2026",
+      "paper": "sign-on and retention bonus agreement",
+      "summary": "$3,000 over 1 year",
+      "url": "https://nursingjobs.now/nurse-contracts/north-carolina-state-nurse-bonus"
+    },
+    {
+      "employer": "Wisconsin state agencies",
+      "place": "WI",
+      "year": "2022",
+      "paper": "sign-on bonus agreement",
+      "summary": "$2,000 over 1 year",
+      "url": "https://nursingjobs.now/nurse-contracts/wisconsin-state-nurse-sign-on-bonus"
+    },
+    {
+      "employer": "Indian Health Service",
+      "place": "US",
+      "year": "2023",
+      "paper": "loan repayment contract",
+      "summary": "$75,000 over 2 years",
+      "url": "https://nursingjobs.now/nurse-contracts/indian-health-service-loan-repayment"
+    },
+    {
+      "employer": "Nurse Corps",
+      "place": "US",
+      "year": "2026",
+      "paper": "loan repayment contract",
+      "summary": "$30,000 over 2 years",
+      "url": "https://nursingjobs.now/nurse-contracts/nurse-corps-loan-repayment"
+    }
+  ],
+  "top_january_2027_gsa_metros": [
+    {
+      "metro": "Park City, UT",
+      "weekly_tax_free_cap_usd": 4137,
+      "lodging_per_night_usd": 499,
+      "meals_per_day_usd": 92
+    },
+    {
+      "metro": "Aspen, CO",
+      "weekly_tax_free_cap_usd": 3577,
+      "lodging_per_night_usd": 419,
+      "meals_per_day_usd": 92
+    },
+    {
+      "metro": "Vail, CO",
+      "weekly_tax_free_cap_usd": 3563,
+      "lodging_per_night_usd": 417,
+      "meals_per_day_usd": 92
+    },
+    {
+      "metro": "Key West, FL",
+      "weekly_tax_free_cap_usd": 3283,
+      "lodging_per_night_usd": 383,
+      "meals_per_day_usd": 86
+    },
+    {
+      "metro": "Telluride, CO",
+      "weekly_tax_free_cap_usd": 3213,
+      "lodging_per_night_usd": 367,
+      "meals_per_day_usd": 92
+    },
+    {
+      "metro": "San Francisco, CA",
+      "weekly_tax_free_cap_usd": 2919,
+      "lodging_per_night_usd": 325,
+      "meals_per_day_usd": 92
+    },
+    {
+      "metro": "Sun Valley / Ketchum, ID",
+      "weekly_tax_free_cap_usd": 2772,
+      "lodging_per_night_usd": 316,
+      "meals_per_day_usd": 80
+    },
+    {
+      "metro": "Steamboat Springs, CO",
+      "weekly_tax_free_cap_usd": 2737,
+      "lodging_per_night_usd": 299,
+      "meals_per_day_usd": 92
+    },
+    {
+      "metro": "Silverthorne / Breckenridge, CO",
+      "weekly_tax_free_cap_usd": 2716,
+      "lodging_per_night_usd": 296,
+      "meals_per_day_usd": 92
+    },
+    {
+      "metro": "Santa Monica, CA",
+      "weekly_tax_free_cap_usd": 2625,
+      "lodging_per_night_usd": 283,
+      "meals_per_day_usd": 92
+    },
+    {
+      "metro": "Boca Raton / Delray Beach / Jupiter, FL",
+      "weekly_tax_free_cap_usd": 2457,
+      "lodging_per_night_usd": 265,
+      "meals_per_day_usd": 86
+    },
+    {
+      "metro": "South Lake Tahoe, CA",
+      "weekly_tax_free_cap_usd": 2436,
+      "lodging_per_night_usd": 262,
+      "meals_per_day_usd": 86
+    },
+    {
+      "metro": "Naples, FL",
+      "weekly_tax_free_cap_usd": 2429,
+      "lodging_per_night_usd": 267,
+      "meals_per_day_usd": 80
+    },
+    {
+      "metro": "Vero Beach, FL",
+      "weekly_tax_free_cap_usd": 2331,
+      "lodging_per_night_usd": 259,
+      "meals_per_day_usd": 74
+    },
+    {
+      "metro": "Fort Lauderdale, FL",
+      "weekly_tax_free_cap_usd": 2226,
+      "lodging_per_night_usd": 232,
+      "meals_per_day_usd": 86
+    }
+  ],
+  "interactive_tools": {
+    "contract_exit_calculator": "https://nursingjobs.now/breaking-a-nursing-contract",
+    "travel_exit_calculator": "https://nursingjobs.now/breaking-a-nursing-contract/travel-nurse",
+    "employer_contracts_index": "https://nursingjobs.now/nurse-contracts",
+    "travel_stipend_calculator": "https://nursingjobs.now/calculators/travel-nurse-stipend-calculator",
+    "gsa_blended_rate_calculator": "https://nursingjobs.now/tools/gsa-stipend-blended-rate-calculator",
+    "compact_license_pay_finder": "https://nursingjobs.now/calculators/rn-compact-license-pay-finder",
+    "spanish_travel_tax_guide": "https://nursingjobs.now/es/impuestos-enfermera-viajera",
+    "spanish_hospital_pay": "https://nursingjobs.now/es/salarios-hospitales-enfermeria"
+  }
+}
