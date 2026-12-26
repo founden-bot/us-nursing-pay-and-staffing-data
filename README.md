@@ -10,6 +10,7 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
 ## Latest Release: January 2027 Winter-Surge & Compact-State Pay (EN/ES)
 
 - **[January 2027 US Travel Nurse Winter-Surge & eNLC Compact-State Pay Benchmarks (EN/ES)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/january-2027-winter-surge-compact-pay/)** (`january-2027-winter-surge-compact-pay/`): 37,263 live RN/LPN travel contracts across 88 agencies & 51 states/DC joined with 40-state eNLC compact status, 34 specialties, and Spanish bilingual pay guides ([Offer Check](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-winter-surge) | [En Espanol](https://nursingjobs.now/es?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-winter-surge)).
+- **Branded January 2027 Winter-Census Nurse Pay Report (PDF, CC BY 4.0):** [Download PDF](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/january-2027-winter-surge-compact-pay/nursingjobsnow-january-2027-winter-census-nurse-pay-report.pdf) | [Free RN, LPN, CNA & Travel Nurse Job Alerts by State](https://nursingjobs.now/job-alerts?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_winter_census)
 
 ## Snapshot Highlights (December 18, 2026)
 
