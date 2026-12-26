@@ -1,0 +1,35 @@
+specialty_slug,specialty_name,clinical_track,open_travel_jobs,jobs_with_posted_pay,agencies_reporting,weekly_pay_p25_usd,weekly_pay_median_usd,weekly_pay_p75_usd,measured_at
+crna,Certified registered nurse anesthetist,nurse-practitioners,71,42,1,5565,6530,7060,2026-12-25
+neonatal-nurse-practitioner,Neonatal nurse practitioner,nurse-practitioners,8,8,2,4064,4151,4223,2026-12-25
+nurse-practitioner,Nurse practitioner,nurse-practitioners,52,27,3,2776,3550,3950,2026-12-25
+nurse-educator,Nurse educator,nurses,4,4,2,3285,3391,3518,2026-12-25
+nurse-manager,Nurse manager,nurses,52,48,11,2582,2967,3339,2026-12-25
+nurse-supervisor,Nurse supervisor,nurses,91,80,12,2212,2541,2700,2026-12-25
+cath-lab-nurse,Cath lab nurse,nurses,1493,1336,21,2371,2539,2810,2026-12-25
+infusion-nurse,Infusion nurse,nurses,120,105,16,2228,2420,2597,2026-12-25
+or-nurse,Operating room nurse,nurses,3269,2856,21,2159,2398,2671,2026-12-25
+labor-and-delivery-nurse,Labor and delivery nurse,nurses,1893,1763,20,2070,2380,2760,2026-12-25
+rn-case-manager,RN case manager,nurses,673,642,19,2099,2363,2648,2026-12-25
+wound-care-nurse,Wound care nurse,nurses,82,72,15,2139,2354,2528,2026-12-25
+endoscopy-nurse,Endoscopy nurse,nurses,281,264,18,2003,2281,2560,2026-12-25
+home-health-nurse,Home health nurse,nurses,617,413,17,2068,2274,2535,2026-12-25
+nicu-nurse,NICU nurse,nurses,546,480,20,2023,2271,2533,2026-12-25
+pediatric-nurse,Pediatric nurse,nurses,349,285,18,2002,2267,2482,2026-12-25
+icu-nurse,ICU nurse,nurses,5365,4715,21,1974,2200,2475,2026-12-25
+pacu-nurse,PACU nurse,nurses,817,744,21,1911,2171,2414,2026-12-25
+er-nurse,Emergency room nurse,nurses,5459,4829,21,1952,2158,2365,2026-12-25
+oncology-nurse,Oncology nurse,nurses,641,542,19,1944,2157,2405,2026-12-25
+ambulatory-care-nurse,Clinic nurse,nurses,215,207,16,1851,2139,2357,2026-12-25
+telemetry-nurse,Telemetry nurse,nurses,5862,5064,21,1915,2118,2304,2026-12-25
+charge-nurse,Charge nurse,nurses,18,18,5,1962,2104,2582,2026-12-25
+registered-nurse,Registered nurse,nurses,2937,2500,21,1875,2075,2304,2026-12-25
+hospice-nurse,Hospice nurse,nurses,98,90,14,1984,2068,2396,2026-12-25
+med-surg-nurse,Med-surg nurse,nurses,4619,4016,20,1859,2058,2275,2026-12-25
+dialysis-nurse,Dialysis nurse,nurses,127,119,19,1836,2053,2140,2026-12-25
+psychiatric-nurse,Psychiatric nurse,nurses,516,456,20,1791,1990,2150,2026-12-25
+mother-baby-nurse,Mother-baby nurse,nurses,237,225,18,1607,1930,2266,2026-12-25
+licensed-practical-nurse,Licensed practical nurse,nurses,805,650,19,1270,1442,1589,2026-12-25
+medication-aide,Medication aide,nursing-assistants,10,8,4,1073,1146,1309,2026-12-25
+dialysis-technician,Dialysis technician,nursing-assistants,6,6,6,1005,1067,1123,2026-12-25
+certified-nursing-assistant,Certified nursing assistant,nursing-assistants,372,293,11,893,1013,1160,2026-12-25
+patient-care-technician,Patient care technician,nursing-assistants,15,14,3,895,935,993,2026-12-25
