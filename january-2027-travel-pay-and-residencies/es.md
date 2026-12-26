@@ -24,3 +24,4 @@ Datos abiertos en vivo medidos el 26 de diciembre de 2026 bajo licencia **CC BY 
 - **Articulo en Medium (Espanol)**: [Salarios de Enfermeras en EE.UU. 2027: Hospitales, Turnos Nocturnos, Puente CNA a RN y Transferencia de Licencia](https://medium.com/@hello_81366/salarios-de-enfermeras-en-ee-uu-709f61509be4)
 - **Podcast Semanal en Espanol**: [NursingJobs.Now Semanal en Open Podcast Directory](https://openpodcastdirectory.com/podcast/25cdf41d-ac39-40c0-9aee-ecf28f344541)
 - **Tarjetas de Estudio Gratis (StudyStack)**: [Enfermeria Shift ES (24 tarjetas clinicas bilingues)](https://www.studystack.com/flashcard-4772160)
+- **Mazos Gratis en AnkiWeb**: [Enfermeria ES-EN 2027 (24 tarjetas clinicas y salarios)](https://ankiweb.net/shared/info/1174705600) | [NCLEX-PN 2027 (24 tarjetas LPN)](https://ankiweb.net/shared/info/385944132)
