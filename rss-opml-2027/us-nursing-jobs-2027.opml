@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>US Nursing Jobs &amp; Travel Nurse Pay Live RSS Feeds (NursingJobs.Now, 2027)</title>
+    <dateCreated>Sat, 26 Dec 2026 14:00:00 GMT</dateCreated>
+    <docs>https://nursingjobs.now/job-alerts?utm_source=opml&amp;utm_medium=rss&amp;utm_campaign=jan2027_opml_pack</docs>
+  </head>
+  <body>
+    <outline text="US Nursing Jobs by Role" title="US Nursing Jobs by Role">
+      <outline type="rss" text="Registered Nurse (RN) Jobs with Posted Pay" title="Registered Nurse (RN) Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;occupation=registered-nurse" htmlUrl="https://nursingjobs.now/high-paying-nursing-jobs"/>
+      <outline type="rss" text="LPN / LVN Jobs with Posted Pay" title="LPN / LVN Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;occupation=licensed-practical-nurse" htmlUrl="https://nursingjobs.now/hospitals-hiring-lpns"/>
+      <outline type="rss" text="CNA &amp; Patient Care Tech Jobs with Posted Pay" title="CNA Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;occupation=certified-nursing-assistant" htmlUrl="https://nursingjobs.now/hospitals-hiring-cnas"/>
+      <outline type="rss" text="Nurse Practitioner (NP) Jobs with Posted Pay" title="Nurse Practitioner Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;occupation=nurse-practitioner" htmlUrl="https://nursingjobs.now/nurse-practitioner-and-pa-fellowships"/>
+      <outline type="rss" text="CRNA (Nurse Anesthetist) Jobs with Posted Pay" title="CRNA Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;occupation=crna" htmlUrl="https://nursingjobs.now/high-paying-nursing-jobs"/>
+      <outline type="rss" text="ICU Nurse Jobs with Posted Pay" title="ICU Nurse Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;occupation=icu-nurse" htmlUrl="https://nursingjobs.now/travel-nurse-pay"/>
+      <outline type="rss" text="ER / Emergency Nurse Jobs with Posted Pay" title="ER Nurse Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;occupation=er-nurse" htmlUrl="https://nursingjobs.now/travel-nurse-pay"/>
+      <outline type="rss" text="Operating Room (OR) Nurse Jobs with Posted Pay" title="OR Nurse Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;occupation=or-nurse" htmlUrl="https://nursingjobs.now/travel-nurse-pay"/>
+    </outline>
+    <outline text="US Nursing Jobs by Top Hiring State" title="US Nursing Jobs by Top Hiring State">
+      <outline type="rss" text="California Nursing Jobs" title="California Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=CA" htmlUrl="https://nursingjobs.now/states/california"/>
+      <outline type="rss" text="Texas Nursing Jobs" title="Texas Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=TX" htmlUrl="https://nursingjobs.now/states/texas"/>
+      <outline type="rss" text="Florida Nursing Jobs" title="Florida Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=FL" htmlUrl="https://nursingjobs.now/states/florida"/>
+      <outline type="rss" text="New York Nursing Jobs" title="New York Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=NY" htmlUrl="https://nursingjobs.now/states/new-york"/>
+      <outline type="rss" text="Illinois Nursing Jobs" title="Illinois Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=IL" htmlUrl="https://nursingjobs.now/states/illinois"/>
+      <outline type="rss" text="Massachusetts Nursing Jobs" title="Massachusetts Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=MA" htmlUrl="https://nursingjobs.now/states/massachusetts"/>
+      <outline type="rss" text="Washington Nursing Jobs" title="Washington Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=WA" htmlUrl="https://nursingjobs.now/states/washington"/>
+      <outline type="rss" text="Pennsylvania Nursing Jobs" title="Pennsylvania Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=PA" htmlUrl="https://nursingjobs.now/states/pennsylvania"/>
+      <outline type="rss" text="Ohio Nursing Jobs" title="Ohio Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=OH" htmlUrl="https://nursingjobs.now/states/ohio"/>
+      <outline type="rss" text="North Carolina Nursing Jobs" title="North Carolina Nursing Jobs" xmlUrl="https://nursingjobs.now/rss/jobs.xml?source=opml&amp;state=NC" htmlUrl="https://nursingjobs.now/states/north-carolina"/>
+    </outline>
+    <outline text="Weekly Nursing Pay &amp; Hiring Podcasts" title="Weekly Nursing Pay Podcasts">
+      <outline type="rss" text="NursingJobs.Now Weekly (English)" title="NursingJobs.Now Weekly" xmlUrl="https://nursingjobs.now/podcast.xml" htmlUrl="https://nursingjobs.now/podcast"/>
+      <outline type="rss" text="NursingJobs.Now Semanal (Espanol)" title="NursingJobs.Now Semanal" xmlUrl="https://nursingjobs.now/es/podcast.xml" htmlUrl="https://nursingjobs.now/es/podcast"/>
+    </outline>
+  </body>
+</opml>
