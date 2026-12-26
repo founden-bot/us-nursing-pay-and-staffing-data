@@ -17,3 +17,10 @@ Datos abiertos en vivo medidos el 26 de diciembre de 2026 bajo licencia **CC BY 
 - [Puente de CNA / LPN a RN (+$26.58/hr BLS)](https://nursingjobs.now/es/de-cna-a-rn?utm_source=github-pages&utm_medium=open-data&utm_campaign=jan2027-es-switchers)
 - [Transferir Licencia de Enfermeria y Estados Compactos eNLC](https://nursingjobs.now/es/transferir-licencia-de-enfermeria?utm_source=github-pages&utm_medium=open-data&utm_campaign=jan2027-es-switchers)
 - [English Edition](./)
+
+## Recursos Adicionales en Espanol (Acceso Gratuito)
+
+- **Guia PDF y CSV en Internet Archive**: [archive.org/details/nursingjobsnow-2027-january-travel-pay-and-new-grad-residencies-en-es](https://archive.org/details/nursingjobsnow-2027-january-travel-pay-and-new-grad-residencies-en-es)
+- **Articulo en Medium (Espanol)**: [Salarios de Enfermeras en EE.UU. 2027: Hospitales, Turnos Nocturnos, Puente CNA a RN y Transferencia de Licencia](https://medium.com/@hello_81366/salarios-de-enfermeras-en-ee-uu-709f61509be4)
+- **Podcast Semanal en Espanol**: [NursingJobs.Now Semanal en Open Podcast Directory](https://openpodcastdirectory.com/podcast/25cdf41d-ac39-40c0-9aee-ecf28f344541)
+- **Tarjetas de Estudio Gratis (StudyStack)**: [Enfermeria Shift ES (24 tarjetas clinicas bilingues)](https://www.studystack.com/flashcard-4772160)
