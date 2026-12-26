@@ -15,7 +15,7 @@ Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, work
   3. [ER Triage (ESI), RSI & Code Blue Pocket Reference Card (2027 PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/er-rsi-code-blue-triage-pocket-card-2027.pdf) ([Live ER RN Jobs](https://nursingjobs.now/occupations/er-nurse?utm_source=github&utm_medium=readme))
   4. [2027 Hospital Sign-On Bonus & Contract Clawback Audit Checklist (PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/hospital-sign-on-bonus-clawback-checklist-2027.pdf) ([Sign-On Bonus Jobs](https://nursingjobs.now/sign-on-bonus-jobs?utm_source=github&utm_medium=readme))
   5. [2027 New-Grad RN Residency Timeline & SBAR Shift Handoff Sheet (PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/new-grad-rn-residency-2027-sbar-handoff-sheet.pdf) ([2027 Residency Cohorts](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=readme))
-  6. [2027 LPN, NP & CRNA Hourly Pay & NLC Compact License Reference (PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/lpn-np-crna-2027-pay-compact-renewal-card.pdf) ([51-State License Renewal](https://nursingjobs.now/nursing-license-renewal-2027?utm_source=github&utm_medium=readme))
+  6. [2027 LPN, NP & CRNA Hourly Pay & NLC Compact License Reference (PDF)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/lpn-np-crna-2027-pay-compact-renewal-card.pdf) ([51-State License Renewal](https://nursingjobs.now/nursing-license-renewal?utm_source=github&utm_medium=readme))
 
 ## Latest Release: January 2027 Winter-Surge & Compact-State Pay (EN/ES)
 
