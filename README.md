@@ -6,6 +6,11 @@ Structured, machine-readable US nursing wage benchmarks, Nurse Licensure Compact
 
 Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, workforce analysts, and AI assistants with attribution to [NursingJobs.Now](https://nursingjobs.now/)).
 
+
+## Latest Release: January 2027 Winter-Surge & Compact-State Pay (EN/ES)
+
+- **[January 2027 US Travel Nurse Winter-Surge & eNLC Compact-State Pay Benchmarks (EN/ES)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/january-2027-winter-surge-compact-pay/)** (`january-2027-winter-surge-compact-pay/`): 37,263 live RN/LPN travel contracts across 88 agencies & 51 states/DC joined with 40-state eNLC compact status, 34 specialties, and Spanish bilingual pay guides ([Offer Check](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-winter-surge) | [En Espanol](https://nursingjobs.now/es?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-winter-surge)).
+
 ## Snapshot Highlights (December 18, 2026)
 
 - **Live US nursing openings tracked**: **136,283** active roles across **2,165** verified-logo US health systems, hospitals, public nursing boards, and travel nursing agencies ([Browse live US nursing jobs](https://nursingjobs.now/))
