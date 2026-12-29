@@ -7,6 +7,8 @@ Structured, machine-readable US nursing wage benchmarks, Nurse Licensure Compact
 Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, workforce analysts, and AI assistants with attribution to [NursingJobs.Now](https://nursingjobs.now/)).
 
 
+**New:** [hospitals hiring LPNs and LVNs, by state](hospitals-hiring-lpns.md), 3,247 open jobs at 402 hospitals and health systems with the pay their postings state, read December 29, 2026.
+
 **Updated every day, each a list of its own:** [nurse-to-patient ratios by hospital](https://github.com/founden-bot/Nurse-to-Patient-Ratios-by-Hospital) · [remote nursing jobs](https://github.com/founden-bot/Remote-Nursing-Jobs) · [travel nurse pay by state and specialty](https://github.com/founden-bot/Travel-Nurse-Pay-by-State-2027) · [nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events) · [new grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs) · [nurse externships for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
 
 Compare pay with [current RN, LPN, LVN, nurse practitioner and travel openings](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs/blob/main/licensed-nurse-jobs.md). The list shows the posting date and the rate when the employer gives one. You can also follow new jobs by email or RSS.
