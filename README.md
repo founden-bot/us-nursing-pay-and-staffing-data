@@ -7,6 +7,16 @@ Structured, machine-readable US nursing wage benchmarks, Nurse Licensure Compact
 Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, workforce analysts, and AI assistants with attribution to [NursingJobs.Now](https://nursingjobs.now/)).
 
 
+## Should you take the fourth shift?
+
+[Download the free travel nurse offer worksheet for Excel](https://raw.githubusercontent.com/founden-bot/us-nursing-pay-and-staffing-data/main/january-2027-travel-pay-and-residencies/travel-nurse-offer-comparison.xlsx)
+
+In a sample Houston ICU week, three 12-hour shifts at $2,340 gross work out to $65 per scheduled hour. Four at $2,700 work out to $56.25. That fourth shift adds $360 for 12 more hours, or $30 per extra hour. The 48-hour package would need to reach $3,120 to match the first offer per hour.
+
+Enter your own weekly gross, paid hours, housing cost and contract length. Count stipends once. The second tab compares posted travel nursing pay in all 50 states and DC on December 28, 2026. Each agency's distinct weekly quote counts once. The live pages below update as openings change.
+
+[Compare travel pay](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=workbook&utm_campaign=jan27-shift-comparison&utm_content=travel) · [Check city stipends](https://nursingjobs.now/travel-nurse-stipends?utm_source=github&utm_medium=workbook&utm_campaign=jan27-shift-comparison&utm_content=stipend) · [Look up a hospital](https://nursingjobs.now/hospital-nurse-pay?utm_source=github&utm_medium=workbook&utm_campaign=jan27-shift-comparison&utm_content=hospitals) · [RN jobs](https://nursingjobs.now/occupations/registered-nurse?utm_source=github&utm_medium=workbook&utm_campaign=jan27-shift-comparison&utm_content=rn) · [LPN/LVN jobs](https://nursingjobs.now/occupations/licensed-practical-nurse?utm_source=github&utm_medium=workbook&utm_campaign=jan27-shift-comparison&utm_content=lpn) · [NP jobs](https://nursingjobs.now/occupations/nurse-practitioner?utm_source=github&utm_medium=workbook&utm_campaign=jan27-shift-comparison&utm_content=np)
+
 ## 2027 Printable Nursing Clinical Cheat Sheets & Pay Audit Checklists (6 Free PDFs)
 
 - **[2027 Nursing Clinical Badge Cards & Pay/Bonus Audit Hub (GitHub Pages)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/cheat-sheets-2027/)** | **[Interactive Guide & Live Openings on NursingJobs.Now](https://nursingjobs.now/nurse-cheat-sheets?utm_source=github&utm_medium=readme&utm_campaign=jan2027_pdfs)**
