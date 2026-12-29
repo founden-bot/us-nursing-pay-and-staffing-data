@@ -1,17 +1,17 @@
 ---
 title: "Hospitals Hiring LPNs and LVNs, by State (January 2027)"
-description: "402 US hospitals and health systems with open LPN and LVN jobs, by state, with the hourly pay their postings state. Read Dec 29, 2026."
+description: "377 US hospitals and health systems with open LPN and LVN jobs, by state, with the hourly pay their postings state. Read Dec 29, 2026."
 ---
 
 # Hospitals Hiring LPNs and LVNs, by State
 
-**3,247 open LPN and LVN jobs at 402 US hospitals and health systems, read Dec 29, 2026.** Of these, 1,320 state an hourly rate. The middle one is **$30.60 an hour**, and half fall between $27.33 and $34.34.
+**2,978 open LPN and LVN jobs at 377 US hospitals and health systems, read Dec 29, 2026.** Of these, 1,232 state an hourly rate. The middle one is **$30.53 an hour**, and half fall between $27.33 and $34.34.
 
 Many of these jobs are in the clinics a hospital runs, not on its wards, so read the posting. [Today's list](https://nursingjobs.now/hospitals-hiring-lpns?utm_source=github&utm_medium=hospital-lpn-list) is read again every night from the employers' own job boards.
 
-A pay figure is the middle of the hourly range in the posting. A hospital shows one when at least three of its postings here state pay, a state when enough of its employers do. The tables hold each state's newest 200 jobs.
+A pay figure is the middle of the hourly range in the posting. A hospital shows one when at least three of its postings here state pay, a state when at least three of its hospitals do. Where a state has more than 200 such jobs, only about its newest 200 are here.
 
-**Jump to:** [Alabama](#alabama) (40) · [Arizona](#arizona) (9) · [Arkansas](#arkansas) (71) · [California](#california) (162) · [Colorado](#colorado) (24) · [Connecticut](#connecticut) (33) · [Delaware](#delaware) (6) · [Florida](#florida) (120) · [Georgia](#georgia) (82) · [Idaho](#idaho) (10) · [Illinois](#illinois) (70) · [Indiana](#indiana) (129) · [Iowa](#iowa) (83) · [Kansas](#kansas) (56) · [Kentucky](#kentucky) (50) · [Louisiana](#louisiana) (98) · [Maine](#maine) (5) · [Maryland](#maryland) (9) · [Massachusetts](#massachusetts) (52) · [Michigan](#michigan) (47) · [Minnesota](#minnesota) (179) · [Mississippi](#mississippi) (48) · [Missouri](#missouri) (146) · [Montana](#montana) (16) · [Nebraska](#nebraska) (44) · [Nevada](#nevada) (5) · [New Hampshire](#new-hampshire) (21) · [New Jersey](#new-jersey) (27) · [New Mexico](#new-mexico) (9) · [New York](#new-york) (252) · [North Carolina](#north-carolina) (86) · [North Dakota](#north-dakota) (50) · [Ohio](#ohio) (278) · [Oklahoma](#oklahoma) (61) · [Oregon](#oregon) (13) · [Pennsylvania](#pennsylvania) (155) · [South Carolina](#south-carolina) (74) · [South Dakota](#south-dakota) (133) · [Tennessee](#tennessee) (107) · [Texas](#texas) (124) · [Vermont](#vermont) (13) · [Virginia](#virginia) (128) · [Washington](#washington) (38) · [West Virginia](#west-virginia) (81) · [Wisconsin](#wisconsin) (103)
+**Jump to:** [Alabama](#alabama) (40) · [Arizona](#arizona) (9) · [Arkansas](#arkansas) (69) · [California](#california) (160) · [Colorado](#colorado) (22) · [Connecticut](#connecticut) (33) · [Delaware](#delaware) (6) · [Florida](#florida) (104) · [Georgia](#georgia) (82) · [Idaho](#idaho) (10) · [Illinois](#illinois) (70) · [Indiana](#indiana) (111) · [Iowa](#iowa) (82) · [Kansas](#kansas) (55) · [Kentucky](#kentucky) (47) · [Louisiana](#louisiana) (98) · [Maine](#maine) (5) · [Maryland](#maryland) (9) · [Massachusetts](#massachusetts) (52) · [Michigan](#michigan) (47) · [Minnesota](#minnesota) (178) · [Mississippi](#mississippi) (48) · [Missouri](#missouri) (142) · [Montana](#montana) (16) · [Nebraska](#nebraska) (44) · [Nevada](#nevada) (5) · [New Hampshire](#new-hampshire) (21) · [New Jersey](#new-jersey) (22) · [New Mexico](#new-mexico) (8) · [New York](#new-york) (196) · [North Carolina](#north-carolina) (85) · [North Dakota](#north-dakota) (50) · [Ohio](#ohio) (199) · [Oklahoma](#oklahoma) (61) · [Oregon](#oregon) (13) · [Pennsylvania](#pennsylvania) (151) · [South Carolina](#south-carolina) (73) · [South Dakota](#south-dakota) (133) · [Tennessee](#tennessee) (106) · [Texas](#texas) (114) · [Vermont](#vermont) (13) · [Virginia](#virginia) (126) · [Washington](#washington) (38) · [West Virginia](#west-virginia) (81) · [Wisconsin](#wisconsin) (102)
 
 ## Alabama
 
@@ -46,7 +46,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Arkansas
 
-71 open jobs, middle pay $25.69 an hour.
+69 open jobs.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -60,15 +60,13 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Baxter Health](https://nursingjobs.now/jobs/baxter-health/licensed-practical-nurse-lpn-fulton-county-nursing?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Mountain Home, Salem |
 | [University of Arkansas for Medical Sciences](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/lpn-pine-bluff-ar?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | UAMS, Hope |
 | [White River Health](https://nursingjobs.now/jobs/white-river-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Mountain View, Batesville |
-| [American Oncology Network](https://nursingjobs.now/jobs/american-oncology-network/lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Mena |
 | [CHRISTUS Health](https://nursingjobs.now/employers/christus-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Hope |
 | [CommonSpirit Health](https://nursingjobs.now/employers/commonspirit-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Morrilton |
-| [Family Allergy & Asthma](https://nursingjobs.now/employers/family-allergy-and-asthma/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Conway |
 | [Universal Health Services](https://nursingjobs.now/employers/universal-health-services/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | North Little Rock |
 
 ## California
 
-162 open jobs, middle pay $39.00 an hour.
+160 open jobs, middle pay $39.00 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -97,7 +95,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Sonoma Specialty Hospital](https://nursingjobs.now/jobs/sonoma-specialty-hospital/wound-care-lvn?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Sebastopol |
 | [Torrance Memorial Medical Center](https://nursingjobs.now/jobs/torrance-memorial-medical-center/utilization-review-nurse-rn-or-lvn-ft-days?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Torrance |
 | [UCSF Health](https://nursingjobs.now/jobs/ucsf-health/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | San Francisco |
-| [Epic Healthcare](https://nursingjobs.now/employers/epic-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | West Rancho Dominguez |
 | [Hoag](https://nursingjobs.now/jobs/hoag/home-health-lvn-hoag-at-home?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Newport Beach |
 | [Huntington Health](https://nursingjobs.now/jobs/huntington-health/licensed-vocational-nurse-per-diem-employee-health-days?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Pasadena |
 | [LifePoint Health](https://nursingjobs.now/employers/lifepoint-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Escondido |
@@ -106,13 +103,12 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Marshall Medical Center](https://nursingjobs.now/jobs/marshall-medical-center/clinic-licensed-vocational-nurse-lvn-community-care-network?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Placerville |
 | [Montage Health](https://nursingjobs.now/jobs/montage-health/clinical-concierge-lvn-mogo-urgent-care-monterey-ca?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Monterey |
 | [Pioneers Memorial Healthcare District](https://nursingjobs.now/jobs/pioneers-memorial-healthcare-district/lvn-cdp-dpnf?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  |  |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Burbank |
 | [ScionHealth](https://nursingjobs.now/employers/scionhealth/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Brea |
 | [Trinity Health](https://nursingjobs.now/employers/trinity-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Fresno |
 
 ## Colorado
 
-24 open jobs, middle pay $32.56 an hour.
+22 open jobs, middle pay $32.56 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -124,9 +120,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Denver Health](https://nursingjobs.now/jobs/denver-health/licensed-practical-nurse-lpn-oasis-transitional-care-unit?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Denver |
 | [Intermountain Health](https://nursingjobs.now/jobs/intermountain-health/licensed-practical-nurse-home-health?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Denver, Lafayette |
 | [Acadia Healthcare](https://nursingjobs.now/employers/acadia-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Westminster |
-| [Bloom Healthcare](https://nursingjobs.now/jobs/bloom-healthcare/lpn-or-registered-nurse-primary-care?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Lakewood |
 | [Craig Hospital](https://nursingjobs.now/jobs/craig-hospital/lpn-float?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Englewood |
-| [Le CYR Consulting](https://nursingjobs.now/jobs/le-cyr-consulting/licensed-practical-nurse-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Fort Carson |
 | [Montrose Regional Health](https://nursingjobs.now/jobs/montrose-regional-health/licensed-practical-nurse-acute-rehab-unit-prn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Montrose |
 | [Southwest Health System](https://nursingjobs.now/jobs/southwest-health-system/licensed-practical-nurse-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Cortez |
 
@@ -154,7 +148,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Florida
 
-120 open jobs, middle pay $31.04 an hour.
+104 open jobs.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -162,29 +156,24 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Cleveland Clinic](https://nursingjobs.now/employers/cleveland-clinic/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 12 |  | Weston, Vero Beach, Stuart and 1 more |
 | [UF Health](https://nursingjobs.now/employers/uf-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 10 |  | Gainesville, Leesburg, Ocala and 2 more |
 | [Universal Health Services](https://nursingjobs.now/employers/universal-health-services/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 10 |  | Bradenton, Jacksonville, Orlando |
-| [Empath Health](https://nursingjobs.now/employers/empath-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 9 |  | Venice, Boca Raton, Fort Lauderdale and 3 more |
 | [AdventHealth](https://nursingjobs.now/employers/adventhealth/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 8 | $30.61 | Kissimmee, Daytona Beach, Altamonte Springs and 5 more |
 | [Baptist Health Care (Pensacola)](https://nursingjobs.now/employers/baptist-health-care-pensacola/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 6 |  | Pensacola, Pace |
 | [Orlando Health](https://nursingjobs.now/employers/orlando-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 6 |  | Orlando, Land O' Lakes, Winter Garden and 1 more |
 | [Acadia Healthcare](https://nursingjobs.now/employers/acadia-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 5 |  | Wesley Chapel, Pace, Lakeland and 1 more |
 | [Jackson Health System](https://nursingjobs.now/jobs/jackson-health-system/prm-licensed-practical-nurse-chs-tgk?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Miami |
 | [Nemours Children's Health](https://nursingjobs.now/jobs/nemours/lpn-primary-care-palm-bay?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Palm Bay, The Villages |
-| [PM Pediatric Care](https://nursingjobs.now/employers/pm-pediatric-care/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 3 | $33.00 | Plantation |
 | [Tampa General Hospital](https://nursingjobs.now/jobs/tampa-general-hospital/licensed-practical-nurse-lead-usftgp-dermatology?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Tampa, St. Petersburg |
 | [CHS (Community Health Systems)](https://nursingjobs.now/employers/chs-community-health-systems/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Naples, Crestview |
-| [Florida Cancer Specialists & Research Institute](https://nursingjobs.now/jobs/florida-cancer-specialists-and-research-institute/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Naples, Gainesville |
 | [ScionHealth](https://nursingjobs.now/employers/scionhealth/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Green Cove Springs, Melbourne |
 | [University of Miami](https://nursingjobs.now/jobs/university-of-miami/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Miami |
 | [Ascension](https://nursingjobs.now/employers/ascension/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Santa Rosa Beach |
 | [Baptist Health (Jacksonville)](https://nursingjobs.now/jobs/baptist-health-jacksonville/licensed-practical-nurse-internal-medicine-group-baptist-baymeadows?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  |  |
 | [Broward Health](https://nursingjobs.now/jobs/broward-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Fort Lauderdale |
-| [Family Allergy & Asthma](https://nursingjobs.now/employers/family-allergy-and-asthma/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Hollywood |
 | [Halifax Health](https://nursingjobs.now/jobs/halifax-health/licensed-practical-nurse-hospice-field?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Ormond Beach |
 | [LifePoint Health](https://nursingjobs.now/employers/lifepoint-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Tampa |
 | [Mayo Clinic](https://nursingjobs.now/employers/mayo-clinic/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Jacksonville |
 | [Memorial Healthcare System (South Florida)](https://nursingjobs.now/jobs/memorial-healthcare-system/employee-health-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Hollywood |
 | [Mount Sinai Medical Center (Miami Beach)](https://nursingjobs.now/jobs/mount-sinai-medical-center-miami/lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Coral Gables |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Orlando |
 
 ## Georgia
 
@@ -255,12 +244,11 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Indiana
 
-129 open jobs, middle pay $24.81 an hour.
+111 open jobs, middle pay $23.42 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
 | [Deaconess Health System](https://nursingjobs.now/employers/deaconess-health-system/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 56 | $23.42 | Evansville, Newburgh, Jasper and 6 more |
-| [Quality Correctional Care](https://nursingjobs.now/employers/quality-correctional-care/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 16 | $39.50 | Fort Wayne, Franklin, Lafayette and 8 more |
 | [Union Health](https://nursingjobs.now/employers/union-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 7 |  | Terre Haute |
 | [Parkview Health](https://nursingjobs.now/employers/parkview-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 6 |  | Fort Wayne, Logansport |
 | [Beacon Health System](https://nursingjobs.now/employers/beacon-health-system/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 5 |  | Elkhart, South Bend |
@@ -275,15 +263,13 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [LifePoint Health](https://nursingjobs.now/employers/lifepoint-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Greenwood |
 | [Trinity Health](https://nursingjobs.now/employers/trinity-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | South Bend, Plymouth |
 | [CommonSpirit Health](https://nursingjobs.now/employers/commonspirit-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Richmond |
-| [Family Allergy & Asthma](https://nursingjobs.now/employers/family-allergy-and-asthma/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | New Albany |
 | [Goshen Health](https://nursingjobs.now/jobs/goshen-health/medical-assistant-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Goshen |
 | [Marion Health](https://nursingjobs.now/jobs/marion-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Marion |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Columbus |
 | [St. Elizabeth Healthcare](https://nursingjobs.now/jobs/st-elizabeth-healthcare/lpn-greendale-urgent-care?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  |  |
 
 ## Iowa
 
-83 open jobs, middle pay $30.00 an hour.
+82 open jobs, middle pay $30.00 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -302,11 +288,10 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Hancock County Health System](https://nursingjobs.now/jobs/hancock-county-health-system/clinic-nurse-ft-rn-lpn-cma-or-paramedic?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Britt |
 | [Mitchell County Regional Health Center](https://nursingjobs.now/jobs/mitchell-county-regional-health-center/hospital-rn-lpn-prn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Osage |
 | [Nebraska Methodist Health System](https://nursingjobs.now/employers/nebraska-methodist-health-system/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Council Bluffs |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Pella |
 
 ## Kansas
 
-56 open jobs, middle pay $30.00 an hour.
+55 open jobs, middle pay $30.00 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -319,13 +304,12 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Allegheny Health Network](https://nursingjobs.now/employers/allegheny-health-network/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Overland Park |
 | [McPherson Hospital](https://nursingjobs.now/jobs/mcpherson-hospital/surgery-clinic-registered-nurse-rn-or-licensed-practical-nurse-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | McPherson |
 | [Minneola Healthcare](https://nursingjobs.now/jobs/minneola-healthcare/clinic-nurse-rn-lpn-cma-cna?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Minneola |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Hesston |
 | [Saint Luke's Health System](https://nursingjobs.now/employers/saint-lukes-health-system/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Iola |
 | [Scott County Hospital](https://nursingjobs.now/jobs/scott-county-hospital/clinic-rn-lpn-immunization-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Scott City |
 
 ## Kentucky
 
-50 open jobs, middle pay $24.12 an hour.
+47 open jobs.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -334,7 +318,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Baptist Health (Kentucky)](https://nursingjobs.now/jobs/baptist-health-kentucky/lpn-float-emergency-dept?utm_source=github&utm_medium=hospital-lpn-list) | 4 |  | Louisville, Elizabethtown, Lexington |
 | [Ephraim McDowell Health](https://nursingjobs.now/jobs/ephraim-mcdowell-health/lpn-5t-full-time-7a-shift?utm_source=github&utm_medium=hospital-lpn-list) | 4 |  | Danville |
 | [UK King's Daughters](https://nursingjobs.now/jobs/uk-kings-daughters/licensed-practical-nurse-ambulatory?utm_source=github&utm_medium=hospital-lpn-list) | 4 |  | UKKD, Kingsbrook |
-| [Family Allergy & Asthma](https://nursingjobs.now/employers/family-allergy-and-asthma/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Newport, Louisville, La Grange |
 | [Mercy Health (Ohio and Kentucky)](https://nursingjobs.now/employers/mercy-health-ohio-kentucky/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Paducah |
 | [UK St. Claire](https://nursingjobs.now/jobs/uk-st-claire/licensed-practical-nurse-ambulatory?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Cardiology Russell Dr. Friday |
 | [CommonSpirit Health](https://nursingjobs.now/employers/commonspirit-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Florence, Lexington |
@@ -426,7 +409,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Minnesota
 
-179 open jobs, middle pay $29.18 an hour.
+178 open jobs, middle pay $29.18 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -445,7 +428,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Riverwood Healthcare](https://nursingjobs.now/jobs/riverwood-healthcare/lpn-cma-rma-primary-care-clinic?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Aitkin, Garrison |
 | [Aspirus Health](https://nursingjobs.now/employers/aspirus/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Duluth |
 | [Mille Lacs Health System](https://nursingjobs.now/jobs/mille-lacs-health-system/licensed-practical-nurse-lakesong-full-time?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Onamia |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Jackson |
 
 ## Mississippi
 
@@ -471,7 +453,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Missouri
 
-146 open jobs, middle pay $27.90 an hour.
+142 open jobs, middle pay $28.13 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -490,8 +472,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [SSM Health](https://nursingjobs.now/employers/ssm-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 4 |  | St. Louis, Bridgeton, Richmond Heights and 1 more |
 | [ScionHealth](https://nursingjobs.now/employers/scionhealth/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | St. Louis, Kansas City |
 | [BJC HealthCare](https://nursingjobs.now/jobs/bjc-healthcare/primary-care-lpn-iv-cert?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Farmington, Sullivan |
-| [Family Allergy & Asthma](https://nursingjobs.now/employers/family-allergy-and-asthma/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Jefferson City, Columbia |
-| [Jordan Valley Health](https://nursingjobs.now/jobs/jordan-valley-health/medical-assistant-ma-licensed-practical-nurse-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Republic, Springfield |
 | [Lake Regional Health System](https://nursingjobs.now/jobs/lake-regional-health-system/licensed-practical-nurse-lpn-or-medical-assistant-cma-rma-ccma?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Osage Beach, Lebanon |
 | [LifePoint Health](https://nursingjobs.now/employers/lifepoint-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | St. Louis, Springfield |
 | [Mosaic Life Care](https://nursingjobs.now/jobs/mosaic-life-care/lpn-iv-certified-clinic-regional-resource-pool?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | St. Joseph |
@@ -558,17 +538,15 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## New Jersey
 
-27 open jobs, middle pay $33.45 an hour.
+22 open jobs, middle pay $33.45 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
 | [Inspira Health](https://nursingjobs.now/employers/inspira-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 5 | $29.17 | Glassboro, Mullica Hill, Vineland and 2 more |
 | [RWJBarnabas Health](https://nursingjobs.now/employers/rwjbarnabas-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 5 | $33.45 | Toms River Township, Eatontown, Elizabeth and 2 more |
-| [Epic Healthcare](https://nursingjobs.now/employers/epic-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 4 |  | Trenton, Berkeley Township, Matawan and 1 more |
 | [AtlantiCare](https://nursingjobs.now/jobs/atlanticare/licensed-practical-nurse-emergency-department-full-time?utm_source=github&utm_medium=hospital-lpn-list) | 3 | $35.52 | Galloway Township, Somers Point, Atlantic City |
 | [Hospital for Special Surgery](https://nursingjobs.now/jobs/hospital-for-special-surgery/licensed-practical-nurse-per-diem?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Paramus |
 | [Hunterdon Health Care System](https://nursingjobs.now/jobs/hunterdon-health-care-system/lpn?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Flemington, Milford |
-| [CentralCare](https://nursingjobs.now/jobs/centralcare/licensed-practical-nurse-lpn-flight-medicine?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | New Hanover Township |
 | [Jefferson Health](https://nursingjobs.now/employers/jefferson-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Gloucester County |
 | [LifePoint Health](https://nursingjobs.now/employers/lifepoint-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Madison |
 | [Northbrook Behavioral Health Hospital.](https://nursingjobs.now/jobs/northbrook-behavioral-health-hospital/lpn-inpatient-behavioral-health?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Gloucester Township |
@@ -577,19 +555,18 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## New Mexico
 
-9 open jobs.
+8 open jobs.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
 | [Presbyterian Healthcare Services](https://nursingjobs.now/employers/presbyterian-healthcare-services/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 5 |  | Albuquerque, Coors, PMG and 1 more |
 | [CHS (Community Health Systems)](https://nursingjobs.now/employers/chs-community-health-systems/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Carlsbad |
-| [Children's Home Healthcare](https://nursingjobs.now/employers/childrens-home-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Albuquerque |
 | [ScionHealth](https://nursingjobs.now/employers/scionhealth/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Albuquerque |
 | [UNM Health](https://nursingjobs.now/jobs/unm-health/lpn-inpatient?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Albuquerque |
 
 ## New York
 
-252 open jobs, middle pay $31.15 an hour.
+196 open jobs (the newest), middle pay $31.15 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -611,15 +588,12 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Alice Hyde Medical Center](https://nursingjobs.now/jobs/alice-hyde-medical-center/lpn-skilled-nursing?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Malone, Plattsburgh |
 | [Champlain Valley Physicians Hospital](https://nursingjobs.now/jobs/champlain-valley-physicians-hospital/lpn-cvph-skilled-nursing-facility?utm_source=github&utm_medium=hospital-lpn-list) | 3 | $36.47 | Plattsburgh |
 | [Glens Falls Hospital](https://nursingjobs.now/employers/glens-falls-hospital/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 3 | $31.53 | Glens Falls, Greenwich |
-| [Hematology Oncology](https://nursingjobs.now/jobs/hematology-oncology/lpn-licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Camillus, Brittonfield |
 | [Hospital for Special Surgery](https://nursingjobs.now/jobs/hospital-for-special-surgery/licensed-practical-nurse-per-diem?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | New York |
 | [Montefiore Einstein](https://nursingjobs.now/jobs/montefiore-einstein/lpn?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Bronx |
-| [PM Pediatric Care](https://nursingjobs.now/employers/pm-pediatric-care/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  |  |
 | [Rome Health](https://nursingjobs.now/jobs/rome-health/lpn-licensed-practical-nurse-rhcf-rome-ny?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Rome |
 | [UPMC](https://nursingjobs.now/employers/upmc/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Dunkirk, Silver Creek |
 | [Allegheny Health Network](https://nursingjobs.now/employers/allegheny-health-network/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Bemus Point |
 | [Elizabethtown Community Hospital](https://nursingjobs.now/jobs/elizabethtown-community-hospital/licensed-practical-nurse-elizabethtown-community-health-center?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Elizabethtown |
-| [Epic Healthcare](https://nursingjobs.now/employers/epic-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | New Rochelle |
 | [Jones Memorial Hospital](https://nursingjobs.now/jobs/jones-memorial-hospital/licensed-practical-nurse-lpn-medical-practice?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Bolivar |
 | [NewYork-Presbyterian](https://nursingjobs.now/jobs/newyork-presbyterian/licensed-practical-nurse-lpn-jansen-hospice-and-palliative-care-full-time-evenings?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Bronxville |
 | [Saratoga Hospital](https://nursingjobs.now/jobs/saratoga-hospital/licensed-practical-nurse-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Wilton |
@@ -627,7 +601,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## North Carolina
 
-86 open jobs, middle pay $30.13 an hour.
+85 open jobs, middle pay $30.13 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -647,7 +621,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Iredell Memorial Hospital](https://nursingjobs.now/jobs/iredell-memorial-hospital/licensed-practical-nurse-lpn-ortho-surgical-weekend-incentive?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Statesville |
 | [UNC Health Blue Ridge](https://nursingjobs.now/jobs/unc-health-blue-ridge/licensed-practical-nurse-ridge?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Morganton |
 | [Universal Health Services](https://nursingjobs.now/employers/universal-health-services/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Raleigh, Winston-Salem |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Shelby |
 | [Randolph Health](https://nursingjobs.now/jobs/randolph-health/certified-medical-assistant-licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Asheboro |
 | [Southeastern Health](https://nursingjobs.now/jobs/southeastern-health/staff-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Lumberton |
 
@@ -664,7 +637,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Ohio
 
-278 open jobs.
+199 open jobs (the newest).
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -681,7 +654,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Fulton County Health Center](https://nursingjobs.now/employers/fulton-county-health-center/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Wauseon, Delta |
 | [Genesis HealthCare System](https://nursingjobs.now/employers/genesis-healthcare-system/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Zanesville |
 | [Avita Health System](https://nursingjobs.now/jobs/avita-health-system/lpn-home-health-hospice?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Galion |
-| [Family Allergy & Asthma](https://nursingjobs.now/employers/family-allergy-and-asthma/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Chillicothe, Dayton |
 | [Holzer Health System](https://nursingjobs.now/jobs/holzer-health-system/cma-rma-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Gallipolis |
 | [LifePoint Health](https://nursingjobs.now/employers/lifepoint-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Avon, Highland Hills |
 | [Nationwide Children's Hospital](https://nursingjobs.now/jobs/nationwide-childrens-hospital/lpn-school-based-health-centers?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Columbus, Bloomfield Township |
@@ -692,8 +664,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Bon Secours](https://nursingjobs.now/employers/bon-secours/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Any city in Ohio |
 | [CommonSpirit Health](https://nursingjobs.now/employers/commonspirit-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Cincinnati |
 | [Dayton Children's Hospital](https://nursingjobs.now/jobs/dayton-childrens-hospital/lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Sidney |
-| [Meridian HealthCare](https://nursingjobs.now/jobs/meridian-healthcare/license-practical-nurse-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Youngstown |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Reynoldsburg |
 | [The Christ Hospital Health Network](https://nursingjobs.now/jobs/the-christ-hospital-health-network/licensed-practical-nurse-mob-colon-rectal-surgery-full-time-days-cincinnati-oh?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Cincinnati |
 | [UPMC](https://nursingjobs.now/employers/upmc/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Steubenville |
 | [Universal Health Services](https://nursingjobs.now/employers/universal-health-services/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | St. Clairsville |
@@ -732,7 +702,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Pennsylvania
 
-155 open jobs, middle pay $26.73 an hour.
+151 open jobs, middle pay $26.73 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -750,15 +720,12 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Lehigh Valley Health Network](https://nursingjobs.now/jobs/lehigh-valley-health-network/inpatient-licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Allentown, Bethlehem, Pottsville |
 | [Main Line Health](https://nursingjobs.now/jobs/main-line-health/medical-assistant-or-licensed-practical-nurse-exton-pa?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Exton, Paoli, Downingtown |
 | [WVU Medicine](https://nursingjobs.now/employers/wvu-medicine/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Uniontown |
-| [PM Pediatric Care](https://nursingjobs.now/employers/pm-pediatric-care/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  |  |
 | [Children's Hospital of Philadelphia](https://nursingjobs.now/jobs/childrens-hospital-of-philadelphia/licensed-practical-nurse-highpoint?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Chalfont |
-| [Epic Healthcare](https://nursingjobs.now/employers/epic-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Flourtown |
-| [Family Allergy & Asthma](https://nursingjobs.now/employers/family-allergy-and-asthma/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Doylestown |
 | [Trinity Health](https://nursingjobs.now/employers/trinity-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Newtown |
 
 ## South Carolina
 
-74 open jobs.
+73 open jobs.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -774,7 +741,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Acadia Healthcare](https://nursingjobs.now/employers/acadia-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Lancaster |
 | [Advocate Health](https://nursingjobs.now/employers/advocate-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Fort Mill |
 | [Novant Health](https://nursingjobs.now/employers/novant-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Mount Pleasant |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Greer |
 | [ScionHealth](https://nursingjobs.now/employers/scionhealth/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Hartsville |
 
 ## South Dakota
@@ -793,7 +759,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Tennessee
 
-107 open jobs.
+106 open jobs.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -812,11 +778,10 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [ScionHealth](https://nursingjobs.now/employers/scionhealth/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Livingston |
 | [Universal Health Services](https://nursingjobs.now/employers/universal-health-services/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Memphis, Ashland City |
 | [CommonSpirit Health](https://nursingjobs.now/employers/commonspirit-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Chattanooga |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Morristown |
 
 ## Texas
 
-124 open jobs, middle pay $27.50 an hour.
+114 open jobs, middle pay $27.91 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -831,19 +796,15 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [LifePoint Health](https://nursingjobs.now/employers/lifepoint-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 6 |  | Paris, Dallas, Plano and 1 more |
 | [Texas Children's](https://nursingjobs.now/employers/texas-childrens/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 6 |  | Houston, Spring, Humble and 1 more |
 | [Ascension](https://nursingjobs.now/employers/ascension/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 4 | $27.48 | Waco, West Lake Hills, Temple |
-| [Children's Home Healthcare](https://nursingjobs.now/employers/childrens-home-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 4 | $27.50 | Amarillo, Cibolo, Fort Worth and 1 more |
 | [Harris Health System](https://nursingjobs.now/jobs/harris-health-system/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=hospital-lpn-list) | 4 | $32.83 | Houston, Bellaire |
 | [Providence](https://nursingjobs.now/employers/providence/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 4 | $32.05 | Lubbock, Plainview |
 | [DHR Health](https://nursingjobs.now/jobs/dhr-health/licensed-vocational-nurse-ft-days-ds-pre-admit-testing?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Edinburg |
 | [Acadia Healthcare](https://nursingjobs.now/employers/acadia-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Center Point, Belton |
-| [CentralCare](https://nursingjobs.now/jobs/centralcare/licensed-vocational-nurse-lvn-family-practice?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | San Antonio, Randolph Air Force Base |
-| [Le CYR Consulting](https://nursingjobs.now/jobs/le-cyr-consulting/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | El Paso, Houston |
 | [UT Health San Antonio](https://nursingjobs.now/jobs/ut-health-san-antonio/licensed-vocational-nurse-senior-cbh-biggs-alzheimer-s-dept?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | San Antonio |
 | [UT Southwestern Medical Center](https://nursingjobs.now/jobs/ut-southwestern-medical-center/ambulatory-lvn?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Dallas |
 | [United Regional (Wichita Falls)](https://nursingjobs.now/jobs/united-regional-wichita-falls/lvn-ma-careplus?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Wichita Falls |
 | [University Medical Center of El Paso](https://nursingjobs.now/jobs/university-medical-center-of-el-paso/lvn-nhc-nhc-northeast-clinic?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | El Paso |
 | [Acute Rehabilitation Hospital of Plano](https://nursingjobs.now/jobs/acute-rehabilitation-hospital-of-plano/lvn-licensed-vocational-nurse-nights-prn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Plano |
-| [American Oncology Network](https://nursingjobs.now/jobs/american-oncology-network/lpn-clinical-support?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Houston |
 | [Coleman County Medical Center](https://nursingjobs.now/jobs/coleman-county-medical-center/lvn-hospital?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Coleman |
 | [CommonSpirit Health](https://nursingjobs.now/employers/commonspirit-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Bryan |
 | [Driscoll Children's Hospital](https://nursingjobs.now/jobs/driscoll-childrens-hospital/service-coord-iii-lvn-valley?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Brownsville |
@@ -851,7 +812,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Hunt Regional Healthcare](https://nursingjobs.now/jobs/hunt-regional-healthcare/lvn-unit-secretary-tele-east?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  |  |
 | [Memorial Hermann Health System](https://nursingjobs.now/jobs/memorial-hermann/lvn-physicians-at-sugar-creek?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Sugar Land |
 | [Methodist Health System (Dallas)](https://nursingjobs.now/jobs/methodist-health-system-dallas/licensed-vocational-nurse-mleu-allen-days?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  |  |
-| [PM Pediatric Care](https://nursingjobs.now/employers/pm-pediatric-care/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  |  |
 | [Parkland Health](https://nursingjobs.now/jobs/parkland-health/licensed-vocational-nurse-acute-response-bachman?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | ARC Bachman |
 | [Scottish Rite for Children](https://nursingjobs.now/jobs/scottish-rite-for-children/licensed-practical-nurse-amb-care-dallas?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Dallas |
 | [UMC Health System](https://nursingjobs.now/jobs/umc-health-system/clinic-licensed-vocational-nurse-lvn-pediatric-associates-of-lubbock-pals-umc-physicians?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Kingspark |
@@ -873,7 +833,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Virginia
 
-128 open jobs, middle pay $30.64 an hour.
+126 open jobs, middle pay $30.64 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -890,7 +850,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [LifePoint Health](https://nursingjobs.now/employers/lifepoint-health/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 3 |  | Wytheville, Lynchburg, Danville |
 | [Acadia Healthcare](https://nursingjobs.now/employers/acadia-healthcare/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Salem, Galax |
 | [Centra Health](https://nursingjobs.now/jobs/centra-health/lpn-ii-clinic-cmg-lynchburg-family-practice-ft-days?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Lynchburg |
-| [Patient First](https://nursingjobs.now/jobs/patient-first/nurse-rn-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Alexandria, Chesapeake |
 | [UVA Health](https://nursingjobs.now/jobs/uva-health/licensed-practical-nurse-cancer-center?utm_source=github&utm_medium=hospital-lpn-list) | 2 |  | Culpeper, Manassas |
 
 ## Washington
@@ -926,7 +885,7 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 
 ## Wisconsin
 
-103 open jobs, middle pay $28.97 an hour.
+102 open jobs, middle pay $28.97 an hour.
 
 | Hospital or health system | Open jobs | Middle pay an hour | Towns |
 |---|---:|---:|---|
@@ -942,7 +901,6 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 | [Beloit Health System](https://nursingjobs.now/jobs/beloit-health-system/licensed-practical-nurse-float-pool?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Beloit |
 | [Burnett Medical Center](https://nursingjobs.now/jobs/burnett-medical-center/cma-or-lpn?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Grantsburg |
 | [HealthPartners](https://nursingjobs.now/employers/healthpartners/lpn-jobs?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | New Richmond |
-| [Premise Health](https://nursingjobs.now/jobs/premise-health/licensed-practical-nurse?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Appleton |
 | [Sauk Prairie Healthcare](https://nursingjobs.now/jobs/sauk-prairie-healthcare/certified-medical-assistant-cma-medical-assistant-ma-licensed-practical-nurse-lpn-primary?utm_source=github&utm_medium=hospital-lpn-list) | 1 |  | Sauk City |
 
 ## Related
@@ -951,4 +909,4 @@ A pay figure is the middle of the hourly range in the posting. A hospital shows 
 - [Nurse-to-patient ratios by hospital](https://github.com/founden-bot/Nurse-to-Patient-Ratios-by-Hospital)
 - [Remote nursing jobs, LPN jobs among them](https://github.com/founden-bot/Remote-Nursing-Jobs)
 
-The jobs behind the tables (3,047) are in [data/hospital-lpn-jobs-2026-12-29.csv](data/hospital-lpn-jobs-2026-12-29.csv), free to reuse with credit to NursingJobs.Now (CC BY 4.0).
+The jobs behind the tables (2,978) are in [data/hospital-lpn-jobs-2026-12-29.csv](data/hospital-lpn-jobs-2026-12-29.csv), free to reuse with credit to NursingJobs.Now (CC BY 4.0).
