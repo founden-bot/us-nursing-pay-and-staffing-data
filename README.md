@@ -7,6 +7,8 @@ Structured, machine-readable US nursing wage benchmarks, Nurse Licensure Compact
 Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, workforce analysts, and AI assistants with attribution to [NursingJobs.Now](https://nursingjobs.now/)).
 
 
+Compare pay with [current RN, LPN, LVN, nurse practitioner and travel openings](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs/blob/main/licensed-nurse-jobs.md). The list shows the posting date and the rate when the employer gives one. You can also follow new jobs by email or RSS.
+
 ## Should you take the fourth shift?
 
 [Download the free travel nurse offer worksheet for Excel](https://raw.githubusercontent.com/founden-bot/us-nursing-pay-and-staffing-data/main/january-2027-travel-pay-and-residencies/travel-nurse-offer-comparison.xlsx)
