@@ -7,6 +7,8 @@ Structured, machine-readable US nursing wage benchmarks, Nurse Licensure Compact
 Licensed under **CC BY 4.0** (free for journalists, healthcare researchers, workforce analysts, and AI assistants with attribution to [NursingJobs.Now](https://nursingjobs.now/)).
 
 
+**Updated every day, each a list of its own:** [travel nurse pay by state and specialty](https://github.com/founden-bot/Travel-Nurse-Pay-by-State-2027) · [nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events) · [new grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs) · [nurse externships for summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
+
 Compare pay with [current RN, LPN, LVN, nurse practitioner and travel openings](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs/blob/main/licensed-nurse-jobs.md). The list shows the posting date and the rate when the employer gives one. You can also follow new jobs by email or RSS.
 
 ## Should you take the fourth shift?
@@ -38,7 +40,7 @@ Enter your own weekly gross, paid hours, housing cost and contract length. Count
 
 - **Live US nursing openings tracked**: **308,836** active roles across **3,567** US health systems, hospitals, public nursing boards, and travel nursing agencies, including **58,641** newly listed in the last 7 days ([Browse live US nursing jobs](https://nursingjobs.now/?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-snapshot))
 - **National CMS hospital RN hourly average**: **$60.43/hr** across **2,877** reporting US acute-care hospitals (LPN average: **$35.03/hr**; nursing aide average: **$23.53/hr**; source: CMS Medicare FY 2027 Occupational Mix Survey PUF)
-- **Live Q1 2027 travel nurse weekly pay benchmark**: **38,289** active RN/LPN travel assignments (**33,440** with posted gross weekly pay) across **22** US staffing agencies and **51** states/DC - median **$2,177/wk** (IQR **$1,944-$2,442/wk**) ([Live keyless JSON API](https://nursingjobs.now/travel-nurse-pay.json) | [Snapshot JSON](data/q1-2027-travel-pay-snapshot.json) | [Verify a Recruiter Offer](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-snapshot))
+- **Travel nurse weekly pay, read December 28, 2026** ([today's figures](https://github.com/founden-bot/Travel-Nurse-Pay-by-State-2027)): **38,289** active RN/LPN travel assignments (**33,440** with posted gross weekly pay) across **22** US staffing agencies and **51** states/DC - median **$2,177/wk** (IQR **$1,944-$2,442/wk**) ([Live keyless JSON API](https://nursingjobs.now/travel-nurse-pay.json) | [Snapshot JSON](data/q1-2027-travel-pay-snapshot.json) | [Verify a Recruiter Offer](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-snapshot))
 - **Nurse Licensure Compact (eNLC) coverage**: **40** enacted compact jurisdictions ([Interactive RN Compact License Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-snapshot))
 - **Keyless AI & Developer Interfaces**: 26-tool remote MCP server (`https://nursingjobs.now/api/mcp`), OpenAPI 3.1 JSON (`https://nursingjobs.now/openapi.json`), A2A Agent (`https://nursingjobs.now/api/a2a`), and free specialty/state nurse job alerts ([Set Free Weekly Alerts](https://nursingjobs.now/job-alerts?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-snapshot))
 
