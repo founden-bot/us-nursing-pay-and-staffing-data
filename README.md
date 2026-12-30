@@ -109,6 +109,7 @@ Explore hospital-by-hospital hourly pay and live posted RN, LPN, NP, CRNA, and C
 ## Free Interactive US Nursing Tools
 
 - [January 2027 Travel Nurse Offer Check (RN & LPN Pay-Package Verifier + Shareable Card)](https://nursingjobs.now/travel-nurse-offer-check) (also available via MCP tool `check_travel_nurse_offer`)
+- [2027 US Return-to-Nursing Openings & Career-Break Rules](return-to-nursing-2027/index.md) ([live filter](https://nursingjobs.now/return-to-nursing?src=github-return-to-nursing), [51-state reactivation rules](https://nursingjobs.now/reactivate-nursing-license?src=github-return-to-nursing))
 - [How to Reactivate a Nursing License by State (51 US Boards + 14 Refresher Courses)](https://nursingjobs.now/reactivate-nursing-license) (also available via MCP tool `check_nurse_license_reactivation`)
 - [Compare US Hospitals Side by Side for Nurses (CMS RN/LPN Wages, Stars & PSLF)](https://nursingjobs.now/compare-hospitals) (also available via MCP tool `compare_hospitals_near_me`)
 - [RN Compact License Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder)
