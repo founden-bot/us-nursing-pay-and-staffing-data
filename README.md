@@ -219,3 +219,20 @@ Added December 25, 2026 from verified FY2027 GSA per diem schedules, NCSBN Nurse
 - **One-Click OPML Feed Pack (20 state/role feeds + EN/ES podcasts):** [`rss-opml-2027/us-nursing-jobs-2027.opml`](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/rss-opml-2027/us-nursing-jobs-2027.opml)
 - **51-State Travel Nurse Weekly Pay CSV (Dec 26, 2026):** [`rss-opml-2027/us-travel-nurse-pay-states-2027.csv`](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/rss-opml-2027/us-travel-nurse-pay-states-2027.csv)
 - **34-Specialty Travel Nurse Weekly Pay CSV (CRNA $6,530/wk, NP $3,550/wk, Cath Lab $2,540/wk, ICU $2,203/wk):** [`rss-opml-2027/us-travel-nurse-pay-specialties-2027.csv`](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/rss-opml-2027/us-travel-nurse-pay-specialties-2027.csv)
+
+## January 1, 2027 Five-License Hospital Wages vs. Travel Stipends (RN, LPN, NP, CRNA, CNA)
+
+Live employer-posted medians measured January 1, 2027 across 350,105 US nursing openings at 3,615 hospitals, health systems, and 41 travel nursing agencies:
+
+| Credential | Live Median Pay (Jan 1, 2027) | Middle 50% (IQR) | Open US Jobs | Live Verified Openings |
+|---|---:|---:|---:|---|
+| CRNA | $175.00/hr | $142.51-$200.00/hr | 1,738 | [Locum & Staff CRNA Jobs](https://nursingjobs.now/locum-crna-jobs?utm_source=github&utm_medium=open-dataset&utm_campaign=jan2027-5license) |
+| Nurse Practitioner (NP) | $80.00/hr | $67.50-$94.51/hr | 4,863 | [NP, FNP & PMHNP Jobs](https://nursingjobs.now/occupations/nurse-practitioner?utm_source=github&utm_medium=open-dataset&utm_campaign=jan2027-5license) |
+| Registered Nurse (RN) | $47.75/hr | $42.50-$57.67/hr | 107,162 | [Hospital RN Jobs](https://nursingjobs.now/occupations/registered-nurse?utm_source=github&utm_medium=open-dataset&utm_campaign=jan2027-5license) |
+| Travel Nurse (RN/LPN) | $2,171/wk | $1,937-$2,443/wk | 42,455 | [Travel vs. Staff Pay](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=open-dataset&utm_campaign=jan2027-5license) |
+| LPN / LVN | $32.50/hr | $29.54-$36.50/hr | 12,896 | [LPN Hospital & Travel Pay](https://nursingjobs.now/2027/lpn-travel-and-staff-pay-2027?utm_source=github&utm_medium=open-dataset&utm_campaign=jan2027-5license) |
+| CNA / Patient Care Tech | $20.00/hr | $19.00-$30.00/hr (typical) | 39,358 | [Hospitals Hiring CNAs](https://nursingjobs.now/hospitals-hiring-cnas?utm_source=github&utm_medium=open-dataset&utm_campaign=jan2027-5license) |
+
+- Interactive 15-state HTML matrix: [five-license-wages-2027.html](https://founden-bot.github.io/Travel-to-Staff-Nurse-Jobs-2027/five-license-wages-2027.html)
+- CSV downloads: `data/jan-2027-five-license/` (CC BY 4.0)
+- Free Sunday/Tuesday/Friday job alerts by license, specialty, shift & state: [nursingjobs.now/job-alerts](https://nursingjobs.now/job-alerts?utm_source=github&utm_medium=open-dataset&utm_campaign=jan2027-5license)
