@@ -1,0 +1,29 @@
+specialty_slug,specialty_name,open_travel_contracts,weekly_median_usd,weekly_p25_usd,weekly_p75_usd,live_hub_url
+crna,"Certified registered nurse anesthetist",72,6530,5565,7060,https://nursingjobs.now/travel-nurse-pay
+nurse-practitioner,"Nurse practitioner",60,3550,3194,3861,https://nursingjobs.now/travel-nurse-pay
+nurse-manager,"Nurse manager",66,2824,2494,3238,https://nursingjobs.now/travel-nurse-pay
+cath-lab-nurse,"Cath lab nurse",1747,2563,2364,2838,https://nursingjobs.now/specialties/cath-lab-rn
+nurse-supervisor,"Nurse supervisor",109,2537,2217,2745,https://nursingjobs.now/travel-nurse-pay
+infusion-nurse,"Infusion nurse",208,2421,2213,2624,https://nursingjobs.now/travel-nurse-pay
+or-nurse,"Operating room nurse",3652,2396,2147,2663,https://nursingjobs.now/specialties/operating-room-rn
+labor-and-delivery-nurse,"Labor and delivery nurse",2141,2376,2051,2752,https://nursingjobs.now/specialties/labor-and-delivery-rn
+rn-case-manager,"RN case manager",770,2368,2107,2666,https://nursingjobs.now/travel-nurse-pay
+wound-care-nurse,"Wound care nurse",125,2356,2173,2597,https://nursingjobs.now/travel-nurse-pay
+endoscopy-nurse,"Endoscopy nurse",380,2295,2051,2551,https://nursingjobs.now/travel-nurse-pay
+pediatric-nurse,"Pediatric nurse",427,2270,2033,2484,https://nursingjobs.now/travel-nurse-pay
+home-health-nurse,"Home health nurse",610,2264,2059,2507,https://nursingjobs.now/specialties/home-health-rn
+nicu-nurse,"NICU nurse",653,2254,2025,2533,https://nursingjobs.now/specialties/nicu-rn
+icu-nurse,"ICU nurse",6054,2200,1970,2484,https://nursingjobs.now/specialties/icu-travel-rn
+oncology-nurse,"Oncology nurse",743,2172,1964,2420,https://nursingjobs.now/travel-nurse-pay
+ambulatory-care-nurse,"Clinic nurse",291,2171,1960,2424,https://nursingjobs.now/travel-nurse-pay
+er-nurse,"Emergency room nurse",6110,2159,1949,2368,https://nursingjobs.now/specialties/er-trauma-rn
+pacu-nurse,"PACU nurse",939,2149,1913,2411,https://nursingjobs.now/travel-nurse-pay
+hospice-nurse,"Hospice nurse",107,2141,1989,2418,https://nursingjobs.now/travel-nurse-pay
+telemetry-nurse,"Telemetry nurse",6541,2117,1912,2306,https://nursingjobs.now/specialties/telemetry-rn
+registered-nurse,"Registered nurse",3574,2089,1896,2326,https://nursingjobs.now/travel-nurse-pay
+dialysis-nurse,"Dialysis nurse",166,2071,1896,2210,https://nursingjobs.now/specialties/dialysis-rn
+med-surg-nurse,"Med-surg nurse",5047,2048,1845,2260,https://nursingjobs.now/specialties/med-surg-rn
+psychiatric-nurse,"Psychiatric nurse",602,2003,1820,2167,https://nursingjobs.now/travel-nurse-pay
+mother-baby-nurse,"Mother-baby nurse",294,1953,1609,2341,https://nursingjobs.now/travel-nurse-pay
+licensed-practical-nurse,"Licensed practical nurse",965,1463,1293,1609,https://nursingjobs.now/travel-nurse-pay
+certified-nursing-assistant,"Certified nursing assistant",413,1013,889,1166,https://nursingjobs.now/travel-nurse-pay
